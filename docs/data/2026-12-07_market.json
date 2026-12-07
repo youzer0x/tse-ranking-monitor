@@ -1,0 +1,780 @@
+{
+  "schema_version": 1,
+  "kind": "market_analysis",
+  "session_date": "2026-12-07",
+  "prev_date": "2026-12-04",
+  "generated_at": "2026-12-07 17:32 JST",
+  "title": "東京株式市場 セクター/テーマ 騰落率分析",
+  "universe": {
+    "description": "東証プライム/スタンダード/グロースの内国普通株のうち当日売買代金1億円以上",
+    "min_turnover_yen": 100000000,
+    "n_liquid": 1564
+  },
+  "market": {
+    "topix_pct": -0.6,
+    "breadth": {
+      "up": 642,
+      "down": 874,
+      "flat": 48
+    },
+    "top_sector_by_turnover": {
+      "name": "電気機器",
+      "turnover_oku": 40082.3
+    },
+    "top_stock_by_turnover": {
+      "code": "285A",
+      "name": "キオクシアホールディングス",
+      "turnover_oku": 17031.7
+    }
+  },
+  "thesis": [
+    "TOPIXは-0.60%と下落し、値上がり642銘柄に対し値下がり874銘柄と売りがやや優勢だった。",
+    "売買代金首位の電気機器は、最大代金の[[キオクシアホールディングス]]が+4.07%と上昇した一方、同業種内の値下がりが多く、騰落の方向が割れた。",
+    "グロース市場を中心に、サイバーセキュリティ・量子関連や決算・格付けの材料が出た中小型株に買いが入った。"
+  ],
+  "overview": {
+    "snapshot": [
+      {
+        "label": "TOPIX（終値ベース）",
+        "value": "-0.60% 3,892.88"
+      },
+      {
+        "label": "値上がり / 値下がり / 変わらず",
+        "value": "642 / 874 / 48"
+      },
+      {
+        "label": "最大売買代金セクター",
+        "value": "電気機器 約4.0兆円"
+      },
+      {
+        "label": "最大売買代金銘柄",
+        "value": "キオクシアホールディングス 約1.7兆円"
+      }
+    ],
+    "points": [
+      "電気機器の加重騰落率は+0.93%だが中央値は-0.76%で、値上がり36銘柄に対し値下がり104銘柄だった。[[キオクシアホールディングス]]（+4.07%）が業種の売買代金の4割強を占め、同社を除くと-1.39%となる。",
+      "非鉄金属は加重騰落率が-4.29%と大きく下げ、[[フジクラ]]（-5.04%）と[[古河電気工業]]（-4.91%）の下落が目立った。",
+      "情報･通信業では[[トレンドマイクロ]]が+6.06%と上昇し、サイバーセキュリティ関連への物色が続いた（[株探](https://s.kabutan.jp/news/n202612070014/)）。"
+    ],
+    "flow": [
+      "大型株では銀行業の[[みずほフィナンシャルグループ]]（-3.06%）が下げ、化学の[[レゾナック・ホールディングス]]（-6.08%）も売られた。",
+      "個別では、[[カナモト]]が2026年10月期の決算と増配、中期経営計画の目標上方修正を12/4に開示し、買われた（[TDnet](https://www.release.tdnet.info/inbs/140120261204591729.pdf)）。"
+    ],
+    "flow_conclusion": [
+      "指数は売りがやや優勢で、電気機器では最大代金銘柄の上昇と業種内の値下がりが並走した。",
+      "小型株は個別材料に左右されやすく、値動きの荒い展開が続く可能性がある。"
+    ]
+  },
+  "sectors33": [
+    {
+      "name": "空運業",
+      "n": 3,
+      "up": 3,
+      "down": 0,
+      "flat": 0,
+      "w_pct": 1.86,
+      "mean_pct": 2.29,
+      "median_pct": 1.88,
+      "turnover_oku": 184.5,
+      "drivers": [
+        {
+          "code": "9202",
+          "name": "ANAホールディングス",
+          "pct": 1.88
+        },
+        {
+          "code": "9201",
+          "name": "日本航空",
+          "pct": 1.79
+        }
+      ]
+    },
+    {
+      "name": "石油･石炭製品",
+      "n": 4,
+      "up": 4,
+      "down": 0,
+      "flat": 0,
+      "w_pct": 1.73,
+      "mean_pct": 1.92,
+      "median_pct": 1.92,
+      "turnover_oku": 184.3,
+      "drivers": [
+        {
+          "code": "5020",
+          "name": "ENEOSホールディングス",
+          "pct": 1.53
+        },
+        {
+          "code": "5019",
+          "name": "出光興産",
+          "pct": 1.8
+        }
+      ]
+    },
+    {
+      "name": "鉄鋼",
+      "n": 19,
+      "up": 16,
+      "down": 2,
+      "flat": 1,
+      "w_pct": 1.52,
+      "mean_pct": 0.98,
+      "median_pct": 0.97,
+      "turnover_oku": 335.8,
+      "drivers": [
+        {
+          "code": "5401",
+          "name": "日本製鉄",
+          "pct": 2.05
+        }
+      ]
+    },
+    {
+      "name": "ゴム製品",
+      "n": 11,
+      "up": 6,
+      "down": 5,
+      "flat": 0,
+      "w_pct": 1.12,
+      "mean_pct": 0.34,
+      "median_pct": 0.76,
+      "turnover_oku": 266.7,
+      "drivers": [
+        {
+          "code": "5108",
+          "name": "ブリヂストン",
+          "pct": 0.76
+        },
+        {
+          "code": "5110",
+          "name": "住友ゴム工業",
+          "pct": 1.83
+        }
+      ]
+    },
+    {
+      "name": "電気機器",
+      "n": 145,
+      "up": 36,
+      "down": 104,
+      "flat": 5,
+      "w_pct": 0.93,
+      "mean_pct": -0.94,
+      "median_pct": -0.76,
+      "turnover_oku": 40082.3,
+      "drivers": [
+        {
+          "code": "285A",
+          "name": "キオクシアホールディングス",
+          "pct": 4.07
+        }
+      ]
+    },
+    {
+      "name": "情報･通信業",
+      "n": 198,
+      "up": 96,
+      "down": 95,
+      "flat": 7,
+      "w_pct": 0.84,
+      "mean_pct": 0.32,
+      "median_pct": 0.0,
+      "turnover_oku": 6498.1,
+      "drivers": [
+        {
+          "code": "4498",
+          "name": "サイバートラスト",
+          "pct": 4.52
+        },
+        {
+          "code": "4704",
+          "name": "トレンドマイクロ",
+          "pct": 6.06
+        }
+      ]
+    },
+    {
+      "name": "水産・農林業",
+      "n": 5,
+      "up": 3,
+      "down": 2,
+      "flat": 0,
+      "w_pct": 0.61,
+      "mean_pct": 0.04,
+      "median_pct": 0.33,
+      "turnover_oku": 29.2,
+      "drivers": [
+        {
+          "code": "1332",
+          "name": "ニッスイ",
+          "pct": 1.27
+        }
+      ]
+    },
+    {
+      "name": "パルプ・紙",
+      "n": 10,
+      "up": 6,
+      "down": 4,
+      "flat": 0,
+      "w_pct": 0.48,
+      "mean_pct": 0.2,
+      "median_pct": 0.25,
+      "turnover_oku": 58.6,
+      "drivers": [
+        {
+          "code": "3941",
+          "name": "レンゴー",
+          "pct": 2.86
+        }
+      ]
+    },
+    {
+      "name": "輸送用機器",
+      "n": 48,
+      "up": 30,
+      "down": 17,
+      "flat": 1,
+      "w_pct": 0.37,
+      "mean_pct": 0.25,
+      "median_pct": 0.35,
+      "turnover_oku": 2408.2,
+      "drivers": [
+        {
+          "code": "7267",
+          "name": "本田技研工業",
+          "pct": 2.26
+        }
+      ]
+    },
+    {
+      "name": "不動産業",
+      "n": 50,
+      "up": 22,
+      "down": 25,
+      "flat": 3,
+      "w_pct": 0.37,
+      "mean_pct": -0.14,
+      "median_pct": -0.02,
+      "turnover_oku": 823.0,
+      "drivers": [
+        {
+          "code": "8801",
+          "name": "三井不動産",
+          "pct": 0.76
+        },
+        {
+          "code": "8830",
+          "name": "住友不動産",
+          "pct": 1.3
+        }
+      ]
+    },
+    {
+      "name": "倉庫･運輸関連業",
+      "n": 8,
+      "up": 3,
+      "down": 5,
+      "flat": 0,
+      "w_pct": 0.04,
+      "mean_pct": -0.0,
+      "median_pct": -0.27,
+      "turnover_oku": 50.7,
+      "drivers": [
+        {
+          "code": "9312",
+          "name": "ケイヒン",
+          "pct": 3.53
+        },
+        {
+          "code": "9301",
+          "name": "三菱倉庫",
+          "pct": 0.57
+        }
+      ]
+    },
+    {
+      "name": "海運業",
+      "n": 6,
+      "up": 4,
+      "down": 2,
+      "flat": 0,
+      "w_pct": -0.02,
+      "mean_pct": 0.24,
+      "median_pct": 0.09,
+      "turnover_oku": 360.8,
+      "drivers": [
+        {
+          "code": "9107",
+          "name": "川崎汽船",
+          "pct": -0.31
+        }
+      ]
+    },
+    {
+      "name": "食料品",
+      "n": 55,
+      "up": 23,
+      "down": 32,
+      "flat": 0,
+      "w_pct": -0.02,
+      "mean_pct": -0.2,
+      "median_pct": -0.09,
+      "turnover_oku": 1194.5,
+      "drivers": [
+        {
+          "code": "2802",
+          "name": "味の素",
+          "pct": -1.77
+        }
+      ]
+    },
+    {
+      "name": "陸運業",
+      "n": 34,
+      "up": 13,
+      "down": 19,
+      "flat": 2,
+      "w_pct": -0.06,
+      "mean_pct": -0.16,
+      "median_pct": -0.16,
+      "turnover_oku": 1052.8,
+      "drivers": [
+        {
+          "code": "9042",
+          "name": "阪急阪神ホールディングス",
+          "pct": -1.57
+        },
+        {
+          "code": "9020",
+          "name": "東日本旅客鉄道",
+          "pct": -0.9
+        }
+      ]
+    },
+    {
+      "name": "サービス業",
+      "n": 113,
+      "up": 65,
+      "down": 46,
+      "flat": 2,
+      "w_pct": -0.16,
+      "mean_pct": 0.36,
+      "median_pct": 0.31,
+      "turnover_oku": 2041.6,
+      "drivers": [
+        {
+          "code": "6098",
+          "name": "リクルートホールディングス",
+          "pct": -1.53
+        }
+      ]
+    },
+    {
+      "name": "小売業",
+      "n": 129,
+      "up": 62,
+      "down": 63,
+      "flat": 4,
+      "w_pct": -0.19,
+      "mean_pct": 0.1,
+      "median_pct": 0.0,
+      "turnover_oku": 2728.5,
+      "drivers": [
+        {
+          "code": "3563",
+          "name": "FOOD & LIFE COMPANIES",
+          "pct": -2.15
+        },
+        {
+          "code": "8267",
+          "name": "イオン",
+          "pct": -2.48
+        }
+      ]
+    },
+    {
+      "name": "鉱業",
+      "n": 4,
+      "up": 2,
+      "down": 2,
+      "flat": 0,
+      "w_pct": -0.19,
+      "mean_pct": 0.11,
+      "median_pct": -0.13,
+      "turnover_oku": 152.6,
+      "drivers": [
+        {
+          "code": "1605",
+          "name": "INPEX",
+          "pct": -0.38
+        }
+      ]
+    },
+    {
+      "name": "証券･商品先物取引業",
+      "n": 23,
+      "up": 13,
+      "down": 10,
+      "flat": 0,
+      "w_pct": -0.22,
+      "mean_pct": 1.3,
+      "median_pct": 0.53,
+      "turnover_oku": 397.3,
+      "drivers": [
+        {
+          "code": "8604",
+          "name": "野村ホールディングス",
+          "pct": -1.79
+        }
+      ]
+    },
+    {
+      "name": "精密機器",
+      "n": 33,
+      "up": 10,
+      "down": 20,
+      "flat": 3,
+      "w_pct": -0.25,
+      "mean_pct": -0.74,
+      "median_pct": -0.52,
+      "turnover_oku": 872.3,
+      "drivers": [
+        {
+          "code": "8050",
+          "name": "セイコーグループ",
+          "pct": -3.53
+        }
+      ]
+    },
+    {
+      "name": "繊維製品",
+      "n": 15,
+      "up": 6,
+      "down": 9,
+      "flat": 0,
+      "w_pct": -0.37,
+      "mean_pct": 2.0,
+      "median_pct": -0.25,
+      "turnover_oku": 126.9,
+      "drivers": [
+        {
+          "code": "3402",
+          "name": "東レ",
+          "pct": -1.15
+        }
+      ]
+    },
+    {
+      "name": "医薬品",
+      "n": 48,
+      "up": 19,
+      "down": 28,
+      "flat": 1,
+      "w_pct": -0.46,
+      "mean_pct": -2.17,
+      "median_pct": -0.45,
+      "turnover_oku": 1766.6,
+      "drivers": [
+        {
+          "code": "2160",
+          "name": "ジーエヌアイグループ",
+          "pct": -11.44
+        }
+      ]
+    },
+    {
+      "name": "卸売業",
+      "n": 97,
+      "up": 54,
+      "down": 39,
+      "flat": 4,
+      "w_pct": -0.47,
+      "mean_pct": 0.23,
+      "median_pct": 0.14,
+      "turnover_oku": 1988.0,
+      "drivers": [
+        {
+          "code": "8031",
+          "name": "三井物産",
+          "pct": -1.38
+        },
+        {
+          "code": "8001",
+          "name": "伊藤忠商事",
+          "pct": -1.19
+        }
+      ]
+    },
+    {
+      "name": "建設業",
+      "n": 67,
+      "up": 24,
+      "down": 41,
+      "flat": 2,
+      "w_pct": -0.5,
+      "mean_pct": -0.33,
+      "median_pct": -0.3,
+      "turnover_oku": 1076.7,
+      "drivers": [
+        {
+          "code": "1802",
+          "name": "大林組",
+          "pct": -1.79
+        },
+        {
+          "code": "1801",
+          "name": "大成建設",
+          "pct": -1.17
+        }
+      ]
+    },
+    {
+      "name": "機械",
+      "n": 107,
+      "up": 49,
+      "down": 54,
+      "flat": 4,
+      "w_pct": -0.66,
+      "mean_pct": -0.22,
+      "median_pct": -0.03,
+      "turnover_oku": 3654.9,
+      "drivers": [
+        {
+          "code": "6146",
+          "name": "ディスコ",
+          "pct": -1.29
+        }
+      ]
+    },
+    {
+      "name": "金属製品",
+      "n": 23,
+      "up": 8,
+      "down": 14,
+      "flat": 1,
+      "w_pct": -0.98,
+      "mean_pct": -0.37,
+      "median_pct": -0.56,
+      "turnover_oku": 439.5,
+      "drivers": [
+        {
+          "code": "3436",
+          "name": "SUMCO",
+          "pct": -1.16
+        }
+      ]
+    },
+    {
+      "name": "その他製品",
+      "n": 32,
+      "up": 14,
+      "down": 16,
+      "flat": 2,
+      "w_pct": -1.12,
+      "mean_pct": -0.25,
+      "median_pct": -0.03,
+      "turnover_oku": 1428.6,
+      "drivers": [
+        {
+          "code": "7974",
+          "name": "任天堂",
+          "pct": -1.76
+        }
+      ]
+    },
+    {
+      "name": "電気･ガス業",
+      "n": 21,
+      "up": 2,
+      "down": 19,
+      "flat": 0,
+      "w_pct": -1.16,
+      "mean_pct": -1.1,
+      "median_pct": -1.32,
+      "turnover_oku": 549.0,
+      "drivers": [
+        {
+          "code": "9501",
+          "name": "東京電力ホールディングス",
+          "pct": -1.56
+        }
+      ]
+    },
+    {
+      "name": "保険業",
+      "n": 10,
+      "up": 1,
+      "down": 9,
+      "flat": 0,
+      "w_pct": -1.21,
+      "mean_pct": -1.04,
+      "median_pct": -0.97,
+      "turnover_oku": 1116.1,
+      "drivers": [
+        {
+          "code": "8766",
+          "name": "東京海上ホールディングス",
+          "pct": -1.59
+        }
+      ]
+    },
+    {
+      "name": "銀行業",
+      "n": 68,
+      "up": 1,
+      "down": 67,
+      "flat": 0,
+      "w_pct": -1.77,
+      "mean_pct": -1.36,
+      "median_pct": -1.34,
+      "turnover_oku": 3381.9,
+      "drivers": [
+        {
+          "code": "8411",
+          "name": "みずほフィナンシャルグループ",
+          "pct": -3.06
+        },
+        {
+          "code": "8306",
+          "name": "三菱UFJフィナンシャル・グループ",
+          "pct": -1.31
+        }
+      ]
+    },
+    {
+      "name": "ガラス･土石製品",
+      "n": 25,
+      "up": 3,
+      "down": 22,
+      "flat": 0,
+      "w_pct": -2.25,
+      "mean_pct": -1.34,
+      "median_pct": -1.53,
+      "turnover_oku": 513.7,
+      "drivers": [
+        {
+          "code": "3110",
+          "name": "日東紡績",
+          "pct": -3.35
+        },
+        {
+          "code": "5344",
+          "name": "MARUWA",
+          "pct": -3.86
+        }
+      ]
+    },
+    {
+      "name": "その他金融業",
+      "n": 24,
+      "up": 7,
+      "down": 16,
+      "flat": 1,
+      "w_pct": -2.3,
+      "mean_pct": -0.61,
+      "median_pct": -0.32,
+      "turnover_oku": 499.4,
+      "drivers": [
+        {
+          "code": "3350",
+          "name": "メタプラネット",
+          "pct": -9.29
+        }
+      ]
+    },
+    {
+      "name": "化学",
+      "n": 111,
+      "up": 29,
+      "down": 77,
+      "flat": 5,
+      "w_pct": -2.44,
+      "mean_pct": -0.59,
+      "median_pct": -0.6,
+      "turnover_oku": 2717.4,
+      "drivers": [
+        {
+          "code": "4004",
+          "name": "レゾナック・ホールディングス",
+          "pct": -6.08
+        }
+      ]
+    },
+    {
+      "name": "非鉄金属",
+      "n": 18,
+      "up": 8,
+      "down": 10,
+      "flat": 0,
+      "w_pct": -4.29,
+      "mean_pct": -1.34,
+      "median_pct": -0.77,
+      "turnover_oku": 4116.3,
+      "drivers": [
+        {
+          "code": "5803",
+          "name": "フジクラ",
+          "pct": -5.04
+        },
+        {
+          "code": "5801",
+          "name": "古河電気工業",
+          "pct": -4.91
+        }
+      ]
+    }
+  ],
+  "theme_matrix": {
+    "rows": [
+      {
+        "side": "buy",
+        "theme": "サイバーセキュリティ",
+        "stocks": "トレンドマイクロ・サイバートラスト",
+        "background": "[[トレンドマイクロ]]などセキュリティ関連に買いが入った。"
+      },
+      {
+        "side": "sell",
+        "theme": "電線・非鉄金属",
+        "stocks": "フジクラ・古河電気工業",
+        "background": "[[フジクラ]]と[[古河電気工業]]が5%前後下落し、非鉄金属の加重騰落率を押し下げた。"
+      }
+    ],
+    "character": "テーマ別の資金移動は、個別材料のある中小型株と大型株の売りが入れ替わる形となった。"
+  },
+  "methodology": {
+    "lines": [
+      "**データ** ▶ [J-Quants API V2](https://jpx-jquants.com/)（Lightプラン）。エンドポイント= /equities/bars/daily（四本値）／/equities/master（業種・区分）／/indices/bars/daily/topix（TOPIX）。取得・集計は本リポジトリの build_market_stats.py（sector_analysis.py 移植版・決定的）。",
+      "**対象** ▶ 東証プライム/スタンダード/グロースの内国普通株（ProdCat=011・Mkt∈{0111,0112,0113}・コード末尾0）。",
+      "**流動性フィルタ** ▶ 当日売買代金1億円以上（薄商いの小型・低位株による騰落率上位の歪みを排除）＝ 1,564銘柄。",
+      "**騰落率** ▶ 調整済み終値(AdjC)ベースの前日比。セクター代表値は**売買代金加重平均**。表の「銘柄」列は当該セクターの騰落を最も主導した銘柄（売買代金加重寄与の上位、最大2銘柄）。"
+    ]
+  },
+  "news_sources": [
+    {
+      "topic": "サイバーセキュリティ関連",
+      "links": [
+        {
+          "label": "株探 前日に動いた銘柄",
+          "url": "https://s.kabutan.jp/news/n202612070014/"
+        }
+      ]
+    },
+    {
+      "topic": "カナモトの決算・増配",
+      "links": [
+        {
+          "label": "TDnet 決算短信",
+          "url": "https://www.release.tdnet.info/inbs/140120261204591729.pdf"
+        }
+      ]
+    }
+  ],
+  "sources_accessed": "2026-12-07",
+  "disclaimer": [
+    "本レポートは J-Quants API のデータと公開情報に基づく市場分析であり、**投資勧誘・投資助言を目的としたものではありません**。",
+    "個別銘柄の騰落要因のうち、決算・開示以外（テーマ・需給・地合い）に帰属する部分は報道・状況からの**推定**を含みます。",
+    "売買代金1億円未満の薄商い銘柄は分析対象外です。数値は取得時点のデータに基づき、事後修正・再集計により変動する可能性があります。"
+  ]
+}
