@@ -1,0 +1,4469 @@
+{
+  "schema_version": 1,
+  "session_date": "2026-12-16",
+  "prev_date": "2026-12-15",
+  "prev5_date": "2026-12-09",
+  "session_window": "2026-12-16 09:00–15:30 JST（前場9:00-11:30／後場12:30-15:30）",
+  "generated_at": "2026-12-16 16:37 JST",
+  "criteria": {
+    "min_pct": 5.0,
+    "min_turnover_yen": 10000000,
+    "min_mcap_oku": 100,
+    "max_rank": 30
+  },
+  "capped": false,
+  "counts": {
+    "qualifying": 30,
+    "ranked": 30,
+    "dropped_turnover": 5,
+    "dropped_mcap": 26,
+    "excluded": 806
+  },
+  "rows": [
+    {
+      "code": "4847",
+      "name": "インテリジェント ウェイブ",
+      "market": "プライム",
+      "sec17": "10",
+      "sec17_name": "情報通信・サービスその他",
+      "sec33": "5250",
+      "sec33_name": "情報･通信業",
+      "scale_cat": "-",
+      "mcap_oku": 558,
+      "mcap_oku_exact": 557.98,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 23.11,
+      "pct5": 29.47,
+      "close": 2131.0,
+      "adj_close": 2131.0,
+      "prev_adj_close": 1731.0,
+      "turnover_yen": 18539700,
+      "turnover_m": 18.5,
+      "disclosures": [
+        {
+          "time": "19:30",
+          "code": "4847",
+          "name": "ＩＷＩ",
+          "title": "2027年６月期配当予想の修正（無配）に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215597301.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "19:30",
+          "code": "4847",
+          "name": "ＩＷＩ",
+          "title": "TISI株式会社による当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215597367.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        }
+      ],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T15:56:56+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：インテリW、フィットイージー、オハラなど",
+          "url": "https://kabutan.jp/stock/news?code=4847&b=n202612160983"
+        },
+        {
+          "datetime": "2026-12-16T15:40:03+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 10 銘柄　　S安＝ 4 銘柄　(12月16日)",
+          "url": "https://kabutan.jp/stock/news?code=4847&b=n202612160916"
+        },
+        {
+          "datetime": "2026-12-16T10:23:15+09:00",
+          "category": "材料",
+          "title": "インテリＷ---ストップ高買い気配、TISIが1株3623円でTOBを実施",
+          "url": "https://kabutan.jp/stock/news?code=4847&b=n202612160407"
+        },
+        {
+          "datetime": "2026-12-16T09:18:00+09:00",
+          "category": "材料",
+          "title": "インテリＷが大量の買い注文にカイ気配で水準切り上げる、ＴＩＳＩがＴＯＢで全株取得へ",
+          "url": "https://kabutan.jp/stock/news?code=4847&b=n202612160300"
+        },
+        {
+          "datetime": "2026-12-15T19:30:00+09:00",
+          "category": "修正",
+          "title": "インテリＷ、今期配当を見送り",
+          "url": "https://kabutan.jp/stock/news?code=4847&b=k202612150070"
+        },
+        {
+          "datetime": "2026-12-15T19:30:00+09:00",
+          "category": "開示",
+          "title": "Notice concerning Expression of Opinion in Favor of the Tender Offer for the Shares of the Company by TISI Inc. and Recommendation to Tender",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215597368/"
+        },
+        {
+          "datetime": "2026-12-15T19:30:00+09:00",
+          "category": "開示",
+          "title": "TISI株式会社による当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215597367/"
+        },
+        {
+          "datetime": "2026-12-15T19:30:00+09:00",
+          "category": "開示",
+          "title": "Notice Regarding Revision of Dividend Forecast for the Fiscal Year Ending June 2027 (No Dividend)",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215597366/"
+        },
+        {
+          "datetime": "2026-12-15T19:30:00+09:00",
+          "category": "開示",
+          "title": "2027年６月期配当予想の修正（無配）に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215597301/"
+        },
+        {
+          "datetime": "2026-12-15T17:30:00+09:00",
+          "category": "市況",
+          "title": "明日の株式相場に向けて＝量子時代のサイバー防衛関連、次の狙い筋",
+          "url": "https://kabutan.jp/stock/news?code=4847&b=n202612151066"
+        },
+        {
+          "datetime": "2026-11-04T18:02:16+09:00",
+          "category": "注目",
+          "title": "★本日の【サプライズ決算】続報 (11月04日)",
+          "url": "https://kabutan.jp/stock/news?code=4847&b=n202611041265"
+        },
+        {
+          "datetime": "2026-11-04T15:30:00+09:00",
+          "category": "決算",
+          "title": "インテリＷ、7-9月期(1Q)経常は3.3倍増益で着地",
+          "url": "https://kabutan.jp/stock/news?code=4847&b=k202611040069"
+        }
+      ],
+      "factor": "TISI株式会社が1株3623円で実施するTOBに対し取締役会が賛同・応募推奨を15日引け後に開示。同時に今期配当を無配へ修正したが、完全子会社化への期待が優先し、買い気配のままストップ高。[意見表明書](https://www.release.tdnet.info/inbs/140120261215597367.pdf)",
+      "factor_kind": "開示",
+      "rank": 1,
+      "sector_cluster": {
+        "sec33": "5250",
+        "name": "情報･通信業",
+        "size": 8,
+        "peers": [
+          {
+            "code": "3624",
+            "name": "アクセルマーク",
+            "rank": 3,
+            "pct": 20.59,
+            "turnover_m": 1974.3,
+            "has_disclosure": false
+          },
+          {
+            "code": "4398",
+            "name": "ブロードバンドセキュリティ",
+            "rank": 15,
+            "pct": 7.84,
+            "turnover_m": 398.2,
+            "has_disclosure": false
+          },
+          {
+            "code": "584A",
+            "name": "LiNKX",
+            "rank": 16,
+            "pct": 7.6,
+            "turnover_m": 140.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "9984",
+            "name": "ソフトバンクグループ",
+            "rank": 17,
+            "pct": 7.23,
+            "turnover_m": 497652.1,
+            "has_disclosure": false
+          },
+          {
+            "code": "3810",
+            "name": "サイバーステップホールディングス",
+            "rank": 22,
+            "pct": 6.3,
+            "turnover_m": 146.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "5572",
+            "name": "Ridge−i",
+            "rank": 26,
+            "pct": 6.07,
+            "turnover_m": 450.5,
+            "has_disclosure": false
+          },
+          {
+            "code": "4376",
+            "name": "くふうカンパニーホールディングス",
+            "rank": 28,
+            "pct": 5.39,
+            "turnover_m": 13.8,
+            "has_disclosure": true
+          }
+        ],
+        "leader_code": "4847",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "5218",
+      "name": "オハラ",
+      "market": "スタンダード",
+      "sec17": "3",
+      "sec17_name": "建設・資材",
+      "sec33": "3400",
+      "sec33_name": "ガラス･土石製品",
+      "scale_cat": "TOPIX Small 2",
+      "mcap_oku": 509,
+      "mcap_oku_exact": 508.63,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 22.95,
+      "pct5": 32.78,
+      "close": 2143.0,
+      "adj_close": 2143.0,
+      "prev_adj_close": 1743.0,
+      "turnover_yen": 2547004100,
+      "turnover_m": 2547.0,
+      "disclosures": [
+        {
+          "time": "15:30",
+          "code": "5218",
+          "name": "オハラ",
+          "title": "2026年10月期決算短信〔日本基準〕(連結)",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596886.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "15:30",
+          "code": "5218",
+          "name": "オハラ",
+          "title": "2026年10月期決算説明資料",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596888.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "15:30",
+          "code": "5218",
+          "name": "オハラ",
+          "title": "2026年10月期連結業績予想と実績の差異に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596889.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "15:30",
+          "code": "5218",
+          "name": "オハラ",
+          "title": "2027年10月期～2029年10月期中期経営計画（フェーズ３）",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596892.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        }
+      ],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T15:56:56+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：インテリW、フィットイージー、オハラなど",
+          "url": "https://kabutan.jp/stock/news?code=5218&b=n202612160983"
+        },
+        {
+          "datetime": "2026-12-16T15:40:03+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 10 銘柄　　S安＝ 4 銘柄　(12月16日)",
+          "url": "https://kabutan.jp/stock/news?code=5218&b=n202612160916"
+        },
+        {
+          "datetime": "2026-12-16T15:31:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１６日＞（大引け）＝アセンテック、セルシード、明治電機工業など",
+          "url": "https://kabutan.jp/stock/news?code=5218&b=n202612160883"
+        },
+        {
+          "datetime": "2026-12-16T14:28:24+09:00",
+          "category": "材料",
+          "title": "オハラ---ストップ高、連続大幅増益見通しや大幅増配を高評価",
+          "url": "https://kabutan.jp/stock/news?code=5218&b=n202612160811"
+        },
+        {
+          "datetime": "2026-12-16T13:32:00+09:00",
+          "category": "材料",
+          "title": "＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」５位にオハラ",
+          "url": "https://kabutan.jp/stock/news?code=5218&b=n202612160745"
+        },
+        {
+          "datetime": "2026-12-16T11:32:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１６日＞（前引け）＝オハラ、Ｔ－ＢＡＳＥ、ＦＥＡＳＹ",
+          "url": "https://kabutan.jp/stock/news?code=5218&b=n202612160539"
+        },
+        {
+          "datetime": "2026-12-16T10:02:00+09:00",
+          "category": "材料",
+          "title": "オハラがマド開け急騰演じる、今期も営業大幅増益予想に加え配当倍増でサプライズ",
+          "url": "https://kabutan.jp/stock/news?code=5218&b=n202612160377"
+        },
+        {
+          "datetime": "2026-12-16T08:57:50+09:00",
+          "category": "材料",
+          "title": "イメージワン、オハラ◆今日のフィスコ注目銘柄◆",
+          "url": "https://kabutan.jp/stock/news?code=5218&b=n202612160244"
+        },
+        {
+          "datetime": "2026-12-15T19:08:55+09:00",
+          "category": "注目",
+          "title": "★本日の【イチオシ決算】 ＦＥＡＳＹ、テクノフレ、オハラ (12月15日)",
+          "url": "https://kabutan.jp/stock/news?code=5218&b=n202612151156"
+        },
+        {
+          "datetime": "2026-12-15T17:05:20+09:00",
+          "category": "注目",
+          "title": "★本日の【サプライズ決算】速報 (12月15日)",
+          "url": "https://kabutan.jp/stock/news?code=5218&b=n202612151044"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "決算",
+          "title": "オハラ、前期経常が上振れ着地・今期は51％増益、26円増配へ",
+          "url": "https://kabutan.jp/stock/news?code=5218&b=k202612150035"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年10月期～2029年10月期中期経営計画（フェーズ３）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215596892/"
+        }
+      ],
+      "factor": "前期(26年10月期)の経常は上振れ着地となり、今期(27年10月期)は51%増益、年間配当を倍増する計画を15日引け後に開示。中期経営計画も同時公表し、決算・増配のサプライズを好感してストップ高。[決算短信](https://www.release.tdnet.info/inbs/140120261215596886.pdf)",
+      "factor_kind": "開示",
+      "rank": 2
+    },
+    {
+      "code": "3624",
+      "name": "アクセルマーク",
+      "market": "グロース",
+      "sec17": "10",
+      "sec17_name": "情報通信・サービスその他",
+      "sec33": "5250",
+      "sec33_name": "情報･通信業",
+      "scale_cat": "-",
+      "mcap_oku": 107,
+      "mcap_oku_exact": 107.11,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 20.59,
+      "pct5": 56.19,
+      "close": 164.0,
+      "adj_close": 164.0,
+      "prev_adj_close": 136.0,
+      "turnover_yen": 1974289600,
+      "turnover_m": 1974.3,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-07T11:22:02+09:00",
+          "category": "５％",
+          "title": "アクセルＭについて、コンヴァノは保有割合が増加したと報告 [変更報告書No.1]",
+          "url": "https://kabutan.jp/stock/news?code=3624&b=n202612070471"
+        },
+        {
+          "datetime": "2026-12-02T15:30:00+09:00",
+          "category": "開示",
+          "title": "独立役員届出書",
+          "url": "https://kabutan.jp/disclosures/pdf/20261202/140120261201589973/"
+        },
+        {
+          "datetime": "2026-12-01T08:00:00+09:00",
+          "category": "開示",
+          "title": "2026年定時株主総会その他の電子提供措置事項（交付書面省略事項）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261201/140120261130588436/"
+        },
+        {
+          "datetime": "2026-12-01T08:00:00+09:00",
+          "category": "開示",
+          "title": "2026年定時株主総会招集通知",
+          "url": "https://kabutan.jp/disclosures/pdf/20261201/140120261130588432/"
+        },
+        {
+          "datetime": "2026-11-30T15:49:02+09:00",
+          "category": "５％",
+          "title": "アクセルＭについて、一般社団法人メディカルアライアンスは保有割合が増加したと報告 [変更報告書No.1]",
+          "url": "https://kabutan.jp/stock/news?code=3624&b=n202611300849"
+        },
+        {
+          "datetime": "2026-11-30T15:48:02+09:00",
+          "category": "５％",
+          "title": "アクセルＭについて、一般社団法人メディカルアライアンスは保有割合が増加したと報告 [変更報告書No.2]",
+          "url": "https://kabutan.jp/stock/news?code=3624&b=n202611300847"
+        },
+        {
+          "datetime": "2026-11-30T15:39:02+09:00",
+          "category": "５％",
+          "title": "アクセルＭについて、一般社団法人メディカルアライアンスは保有割合が5％を超えたと報告 [大量保有報告書]",
+          "url": "https://kabutan.jp/stock/news?code=3624&b=n202611300792"
+        },
+        {
+          "datetime": "2026-11-30T15:30:00+09:00",
+          "category": "開示",
+          "title": "第三者割当による第34回新株予約権の払込完了に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588831/"
+        },
+        {
+          "datetime": "2026-11-26T15:40:22+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 6 銘柄　　S安＝ 1 銘柄　(11月26日)",
+          "url": "https://kabutan.jp/stock/news?code=3624&b=n202611260872"
+        },
+        {
+          "datetime": "2026-11-24T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2芝浦メカトロニクス、アドバンテスト、日東紡績など",
+          "url": "https://kabutan.jp/stock/news?code=3624&b=n202611240116"
+        },
+        {
+          "datetime": "2026-11-21T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2芝浦メカトロニクス、アドバンテスト、日東紡績など",
+          "url": "https://kabutan.jp/stock/news?code=3624&b=n202611210163"
+        }
+      ],
+      "factor": "親会社コンヴァノは5月の子会社化以降、出資・融資枠拡大を進めてきたが、12/7・12/9付の変更報告書では第34回新株予約権(1,165万株分)を全量行使し保有比率73.61%を維持しつつ資金調達面の関与を強めたと判明した。[変更報告書(12/9)](https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZMU2.pdf)ヘルスケア事業強化への期待も相まって、値がさの軽い同株に思惑買いが続いているとみられる。",
+      "factor_kind": "テーマ",
+      "rank": 3,
+      "sector_cluster": {
+        "sec33": "5250",
+        "name": "情報･通信業",
+        "size": 8,
+        "peers": [
+          {
+            "code": "4847",
+            "name": "インテリジェント ウェイブ",
+            "rank": 1,
+            "pct": 23.11,
+            "turnover_m": 18.5,
+            "has_disclosure": true
+          },
+          {
+            "code": "4398",
+            "name": "ブロードバンドセキュリティ",
+            "rank": 15,
+            "pct": 7.84,
+            "turnover_m": 398.2,
+            "has_disclosure": false
+          },
+          {
+            "code": "584A",
+            "name": "LiNKX",
+            "rank": 16,
+            "pct": 7.6,
+            "turnover_m": 140.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "9984",
+            "name": "ソフトバンクグループ",
+            "rank": 17,
+            "pct": 7.23,
+            "turnover_m": 497652.1,
+            "has_disclosure": false
+          },
+          {
+            "code": "3810",
+            "name": "サイバーステップホールディングス",
+            "rank": 22,
+            "pct": 6.3,
+            "turnover_m": 146.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "5572",
+            "name": "Ridge−i",
+            "rank": 26,
+            "pct": 6.07,
+            "turnover_m": 450.5,
+            "has_disclosure": false
+          },
+          {
+            "code": "4376",
+            "name": "くふうカンパニーホールディングス",
+            "rank": 28,
+            "pct": 5.39,
+            "turnover_m": 13.8,
+            "has_disclosure": true
+          }
+        ],
+        "leader_code": "4847",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "9163",
+      "name": "ナレルグループ",
+      "market": "グロース",
+      "sec17": "10",
+      "sec17_name": "情報通信・サービスその他",
+      "sec33": "9050",
+      "sec33_name": "サービス業",
+      "scale_cat": "-",
+      "mcap_oku": 210,
+      "mcap_oku_exact": 209.88,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 20.04,
+      "pct5": 20.46,
+      "close": 2396.0,
+      "adj_close": 2396.0,
+      "prev_adj_close": 1996.0,
+      "turnover_yen": 48638800,
+      "turnover_m": 48.6,
+      "disclosures": [
+        {
+          "time": "16:00",
+          "code": "9163",
+          "name": "Ｇ－ナレルグループ",
+          "title": "MBOの実施に関する賛同の意見表明及び応募の推奨に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596407.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "16:00",
+          "code": "9163",
+          "name": "Ｇ－ナレルグループ",
+          "title": "株式会社AP97による株式会社ナレルグループ（証券コード：9163）の株券等に対する公開買付けの開始に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596409.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "16:00",
+          "code": "9163",
+          "name": "Ｇ－ナレルグループ",
+          "title": "2027年10月期の剰余金の配当（無配）に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596428.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "16:00",
+          "code": "9163",
+          "name": "Ｇ－ナレルグループ",
+          "title": "2026年10月期決算短信〔ＩＦＲＳ〕(連結)",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596337.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "16:00",
+          "code": "9163",
+          "name": "Ｇ－ナレルグループ",
+          "title": "剰余金の配当に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596411.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "16:00",
+          "code": "9163",
+          "name": "Ｇ－ナレルグループ",
+          "title": "2026年10月期決算説明資料",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596429.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "16:00",
+          "code": "9163",
+          "name": "Ｇ－ナレルグループ",
+          "title": "事業計画及び成長可能性に関する資料",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596476.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        }
+      ],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T15:41:10+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:イトクロが大幅反発、ナレルグループがストップ高",
+          "url": "https://kabutan.jp/stock/news?code=9163&b=n202612160928"
+        },
+        {
+          "datetime": "2026-12-16T15:40:03+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 10 銘柄　　S安＝ 4 銘柄　(12月16日)",
+          "url": "https://kabutan.jp/stock/news?code=9163&b=n202612160916"
+        },
+        {
+          "datetime": "2026-12-16T15:30:00+09:00",
+          "category": "開示",
+          "title": "November 2026 KPI Announcement",
+          "url": "https://kabutan.jp/disclosures/pdf/20261216/140120261216597605/"
+        },
+        {
+          "datetime": "2026-12-16T15:30:00+09:00",
+          "category": "開示",
+          "title": "2026年11月度ＫＰＩのお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261216/140120261216597592/"
+        },
+        {
+          "datetime": "2026-12-16T09:54:08+09:00",
+          "category": "材料",
+          "title": "ナレルグループ---ストップ高買い気配、MBOで上場廃止へ、TOB価格は1株3220円",
+          "url": "https://kabutan.jp/stock/news?code=9163&b=n202612160355"
+        },
+        {
+          "datetime": "2026-12-16T09:07:00+09:00",
+          "category": "材料",
+          "title": "ナレルＧがカイ気配スタート、ＭＢＯ発表でＴＯＢ価格３２２０円にサヤ寄せ",
+          "url": "https://kabutan.jp/stock/news?code=9163&b=n202612160284"
+        },
+        {
+          "datetime": "2026-12-15T16:00:00+09:00",
+          "category": "決算",
+          "title": "ナレルＧ、今期最終は7％増益、配当を見送り",
+          "url": "https://kabutan.jp/stock/news?code=9163&b=k202612150059"
+        },
+        {
+          "datetime": "2026-12-15T16:00:00+09:00",
+          "category": "開示",
+          "title": "FY2026.10 Financial Results Presentation",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214596480/"
+        },
+        {
+          "datetime": "2026-12-15T16:00:00+09:00",
+          "category": "開示",
+          "title": "Business Plan and Growth Potential",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214596479/"
+        },
+        {
+          "datetime": "2026-12-15T16:00:00+09:00",
+          "category": "開示",
+          "title": "Notice Regarding Dividend of Surplus",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214596478/"
+        },
+        {
+          "datetime": "2026-12-15T16:00:00+09:00",
+          "category": "開示",
+          "title": "Notice Regarding Dividends of Surplus (No Dividend) for the Fiscal Year Ending October 2027",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214596477/"
+        },
+        {
+          "datetime": "2026-12-15T16:00:00+09:00",
+          "category": "開示",
+          "title": "事業計画及び成長可能性に関する資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214596476/"
+        }
+      ],
+      "factor": "経営陣によるMBOで株式会社AP97がTOBを開始すると開示、買付価格は1株3220円で15日終値1996円を6割超上回る。会社は賛同を表明し株主に応募を推奨、スクイーズアウトを経て上場廃止となる見通し。TOB価格にサヤ寄せする形でカイ気配ストップ高となった。[株探](https://s.kabutan.jp/news/n202612160355/)",
+      "factor_kind": "開示",
+      "rank": 4,
+      "sector_cluster": {
+        "sec33": "9050",
+        "name": "サービス業",
+        "size": 4,
+        "peers": [
+          {
+            "code": "2175",
+            "name": "エス・エム・エス",
+            "rank": 5,
+            "pct": 17.74,
+            "turnover_m": 1123.5,
+            "has_disclosure": false
+          },
+          {
+            "code": "212A",
+            "name": "フィットイージー",
+            "rank": 6,
+            "pct": 16.85,
+            "turnover_m": 4449.1,
+            "has_disclosure": true
+          },
+          {
+            "code": "446A",
+            "name": "ノースサンド",
+            "rank": 24,
+            "pct": 6.2,
+            "turnover_m": 4238.2,
+            "has_disclosure": false
+          }
+        ],
+        "leader_code": "212A",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "2175",
+      "name": "エス・エム・エス",
+      "market": "プライム",
+      "sec17": "10",
+      "sec17_name": "情報通信・サービスその他",
+      "sec33": "9050",
+      "sec33_name": "サービス業",
+      "scale_cat": "TOPIX Small 1",
+      "mcap_oku": 2436,
+      "mcap_oku_exact": 2435.74,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 17.74,
+      "pct5": 11.71,
+      "close": 2967.0,
+      "adj_close": 2967.0,
+      "prev_adj_close": 2520.0,
+      "turnover_yen": 1123492500,
+      "turnover_m": 1123.5,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-10T15:00:00+09:00",
+          "category": "開示",
+          "title": "年間問い合わせ4万件超の葬儀社紹介「安心葬儀」において「僧侶手配会社紹介サービス」を提供開始",
+          "url": "https://kabutan.jp/disclosures/pdf/20261210/140120261210594260/"
+        },
+        {
+          "datetime": "2026-12-01T20:00:00+09:00",
+          "category": "開示",
+          "title": "法定事後開示書類（会社分割）（株式会社ストレスチェック）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261201/140120261201590239/"
+        },
+        {
+          "datetime": "2026-12-01T20:00:00+09:00",
+          "category": "開示",
+          "title": "法定事後開示書類（会社分割）（メドケア株式会社）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261201/140120261201590233/"
+        },
+        {
+          "datetime": "2026-11-13T12:30:00+09:00",
+          "category": "開示",
+          "title": "エス・エム・エス、介護分野の外国人材紹介「カイゴジョブグローバル」提供開始～国内外の外国人材の紹介から定着までワンストップで支援～",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261113578287/"
+        }
+      ],
+      "factor": "オアシス・マネジメント(保有比率25%超)による株主提案圧力が続くなか、10/29にメディカルプラットフォーム事業の売却・撤退方針を決議しポートフォリオ再編を進めてきた。[方針決定のお知らせ](https://www.bm-sms.co.jp/ir-news/20261029-2/)収益性改善期待を背景にした戻り基調が続くなか、本日は上昇が加速し大幅高となったとみられる。",
+      "factor_kind": "テーマ",
+      "rank": 5,
+      "sector_cluster": {
+        "sec33": "9050",
+        "name": "サービス業",
+        "size": 4,
+        "peers": [
+          {
+            "code": "9163",
+            "name": "ナレルグループ",
+            "rank": 4,
+            "pct": 20.04,
+            "turnover_m": 48.6,
+            "has_disclosure": true
+          },
+          {
+            "code": "212A",
+            "name": "フィットイージー",
+            "rank": 6,
+            "pct": 16.85,
+            "turnover_m": 4449.1,
+            "has_disclosure": true
+          },
+          {
+            "code": "446A",
+            "name": "ノースサンド",
+            "rank": 24,
+            "pct": 6.2,
+            "turnover_m": 4238.2,
+            "has_disclosure": false
+          }
+        ],
+        "leader_code": "212A",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "212A",
+      "name": "フィットイージー",
+      "market": "プライム",
+      "sec17": "10",
+      "sec17_name": "情報通信・サービスその他",
+      "sec33": "9050",
+      "sec33_name": "サービス業",
+      "scale_cat": "TOPIX Small 2",
+      "mcap_oku": 583,
+      "mcap_oku_exact": 583.46,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 16.85,
+      "pct5": 24.02,
+      "close": 3495.0,
+      "adj_close": 3495.0,
+      "prev_adj_close": 2991.0,
+      "turnover_yen": 4449137000,
+      "turnover_m": 4449.1,
+      "disclosures": [
+        {
+          "time": "15:30",
+          "code": "212A",
+          "name": "フィットイージー",
+          "title": "2026年10月期　決算短信〔日本基準〕（非連結）",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596670.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "15:30",
+          "code": "212A",
+          "name": "フィットイージー",
+          "title": "剰余金の配当（期末配当）に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596678.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "15:30",
+          "code": "212A",
+          "name": "フィットイージー",
+          "title": "2026年10月期　決算説明資料",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596701.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "15:30",
+          "code": "212A",
+          "name": "フィットイージー",
+          "title": "中期経営計画のローリングに関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596724.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        }
+      ],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T15:56:56+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：インテリW、フィットイージー、オハラなど",
+          "url": "https://kabutan.jp/stock/news?code=212A&b=n202612160983"
+        },
+        {
+          "datetime": "2026-12-16T15:40:03+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 10 銘柄　　S安＝ 4 銘柄　(12月16日)",
+          "url": "https://kabutan.jp/stock/news?code=212A&b=n202612160916"
+        },
+        {
+          "datetime": "2026-12-16T15:31:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１６日＞（大引け）＝アセンテック、セルシード、明治電機工業など",
+          "url": "https://kabutan.jp/stock/news?code=212A&b=n202612160883"
+        },
+        {
+          "datetime": "2026-12-16T11:32:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１６日＞（前引け）＝オハラ、Ｔ－ＢＡＳＥ、ＦＥＡＳＹ",
+          "url": "https://kabutan.jp/stock/news?code=212A&b=n202612160539"
+        },
+        {
+          "datetime": "2026-12-16T10:31:14+09:00",
+          "category": "材料",
+          "title": "フィットイージー---大幅続伸、今期の大幅増益・増配ガイダンスを評価",
+          "url": "https://kabutan.jp/stock/news?code=212A&b=n202612160432"
+        },
+        {
+          "datetime": "2026-12-16T09:55:00+09:00",
+          "category": "材料",
+          "title": "ＦＥＡＳＹはマド開け急伸、２７年１０月期も増収増益・増配へ",
+          "url": "https://kabutan.jp/stock/news?code=212A&b=n202612160356"
+        },
+        {
+          "datetime": "2026-12-15T19:08:55+09:00",
+          "category": "注目",
+          "title": "★本日の【イチオシ決算】 ＦＥＡＳＹ、テクノフレ、オハラ (12月15日)",
+          "url": "https://kabutan.jp/stock/news?code=212A&b=n202612151156"
+        },
+        {
+          "datetime": "2026-12-15T17:05:20+09:00",
+          "category": "注目",
+          "title": "★本日の【サプライズ決算】速報 (12月15日)",
+          "url": "https://kabutan.jp/stock/news?code=212A&b=n202612151044"
+        },
+        {
+          "datetime": "2026-12-15T17:03:00+09:00",
+          "category": "材料",
+          "title": "ＦＥＡＳＹは２７年１０月期も増収増益・増配へ、中計も更新",
+          "url": "https://kabutan.jp/stock/news?code=212A&b=n202612151043"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "決算",
+          "title": "ＦＥＡＳＹ、今期経常は46％増で6期連続最高益、13円増配へ",
+          "url": "https://kabutan.jp/stock/news?code=212A&b=k202612150028"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "FY2026 Financial Results",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215596761/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "中期経営計画のローリングに関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215596724/"
+        }
+      ],
+      "factor": "12/15引け後に26年10月期決算と中計ローリングを発表。経常益は54.7%増の35.85億円で着地し、27年10月期も増収増益・6期連続最高益を見込む。年間配当を13円増の64円とする増配方針も示し、大幅増益・増配ガイダンスを好感した買いが続伸を支えた。[株探](https://s.kabutan.jp/news/n202612160432/)",
+      "factor_kind": "開示",
+      "rank": 6,
+      "sector_cluster": {
+        "sec33": "9050",
+        "name": "サービス業",
+        "size": 4,
+        "peers": [
+          {
+            "code": "9163",
+            "name": "ナレルグループ",
+            "rank": 4,
+            "pct": 20.04,
+            "turnover_m": 48.6,
+            "has_disclosure": true
+          },
+          {
+            "code": "2175",
+            "name": "エス・エム・エス",
+            "rank": 5,
+            "pct": 17.74,
+            "turnover_m": 1123.5,
+            "has_disclosure": false
+          },
+          {
+            "code": "446A",
+            "name": "ノースサンド",
+            "rank": 24,
+            "pct": 6.2,
+            "turnover_m": 4238.2,
+            "has_disclosure": false
+          }
+        ],
+        "leader_code": "212A",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "3565",
+      "name": "アセンテック",
+      "market": "スタンダード",
+      "sec17": "13",
+      "sec17_name": "商社・卸売",
+      "sec33": "6050",
+      "sec33_name": "卸売業",
+      "scale_cat": "TOPIX Small 2",
+      "mcap_oku": 212,
+      "mcap_oku_exact": 212.5,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 16.51,
+      "pct5": 12.53,
+      "close": 494.0,
+      "adj_close": 494.0,
+      "prev_adj_close": 424.0,
+      "turnover_yen": 765175200,
+      "turnover_m": 765.2,
+      "disclosures": [
+        {
+          "time": "15:30",
+          "code": "3565",
+          "name": "アセンテック",
+          "title": "連結子会社との会社分割（簡易吸収分割）による事業の承継に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596474.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "15:30",
+          "code": "3565",
+          "name": "アセンテック",
+          "title": "2027年１月期第３四半期決算短信〔日本基準〕（連結）",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596471.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "15:30",
+          "code": "3565",
+          "name": "アセンテック",
+          "title": "2027年１月期第３四半期 決算短信補足資料",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596472.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "15:30",
+          "code": "3565",
+          "name": "アセンテック",
+          "title": "2027年１月期第３四半期 決算補足説明資料",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596473.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        }
+      ],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T15:56:56+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：インテリW、フィットイージー、オハラなど",
+          "url": "https://kabutan.jp/stock/news?code=3565&b=n202612160983"
+        },
+        {
+          "datetime": "2026-12-16T15:39:16+09:00",
+          "category": "材料",
+          "title": "アセンテック---3Q累計は通期予算に対し堅調に進捗、通期業績予想を据え置き",
+          "url": "https://kabutan.jp/stock/news?code=3565&b=n202612160914"
+        },
+        {
+          "datetime": "2026-12-16T15:31:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１６日＞（大引け）＝アセンテック、セルシード、明治電機工業など",
+          "url": "https://kabutan.jp/stock/news?code=3565&b=n202612160883"
+        },
+        {
+          "datetime": "2026-12-16T14:17:34+09:00",
+          "category": "材料",
+          "title": "アセンテック---大幅続伸、8-10月期売上高は前年比で大幅増収に",
+          "url": "https://kabutan.jp/stock/news?code=3565&b=n202612160797"
+        },
+        {
+          "datetime": "2026-12-16T14:00:00+09:00",
+          "category": "材料",
+          "title": "アセンテックが続急騰、８～１０月期売上高は６９％増",
+          "url": "https://kabutan.jp/stock/news?code=3565&b=n202612160786"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "決算",
+          "title": "アセンテック、2-10月期(3Q累計)経常が40％減益で着地・8-10月期も49％減益",
+          "url": "https://kabutan.jp/stock/news?code=3565&b=k202612150025"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "連結子会社との会社分割（簡易吸収分割）による事業の承継に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214596474/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年１月期第３四半期 決算補足説明資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214596473/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年１月期第３四半期 決算短信補足資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214596472/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年１月期第３四半期決算短信〔日本基準〕（連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214596471/"
+        },
+        {
+          "datetime": "2026-12-14T19:24:21+09:00",
+          "category": "注目",
+          "title": "★本日の【イチオシ決算】 山王、グッドコムＡ、楽待 (12月14日)",
+          "url": "https://kabutan.jp/stock/news?code=3565&b=n202612141112"
+        },
+        {
+          "datetime": "2026-12-14T17:05:46+09:00",
+          "category": "注目",
+          "title": "★本日の【サプライズ決算】速報 (12月14日)",
+          "url": "https://kabutan.jp/stock/news?code=3565&b=n202612140996"
+        }
+      ],
+      "factor": "15日発表の8-10月期(3Q単独)は経常49%減益、2-10月期累計も40%減益での着地。一方で同期間の売上高は前年比69%増と急回復しており、減益より増収を好感した買いが続き急騰につながったとみられる。連結子会社との会社分割も同時開示。[決算短信](https://www.release.tdnet.info/inbs/140120261214596471.pdf)",
+      "factor_kind": "開示",
+      "rank": 7,
+      "sector_cluster": {
+        "sec33": "6050",
+        "name": "卸売業",
+        "size": 2,
+        "peers": [
+          {
+            "code": "3388",
+            "name": "明治電機工業",
+            "rank": 11,
+            "pct": 9.42,
+            "turnover_m": 661.5,
+            "has_disclosure": true
+          }
+        ],
+        "leader_code": "3565",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "6324",
+      "name": "ハーモニック・ドライブ・システムズ",
+      "market": "プライム",
+      "sec17": "8",
+      "sec17_name": "機械",
+      "sec33": "3600",
+      "sec33_name": "機械",
+      "scale_cat": "TOPIX Mid400",
+      "mcap_oku": 5125,
+      "mcap_oku_exact": 5124.85,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 14.85,
+      "pct5": 17.06,
+      "close": 5413.0,
+      "adj_close": 5413.0,
+      "prev_adj_close": 4713.0,
+      "turnover_yen": 19577962500,
+      "turnover_m": 19578.0,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T15:40:03+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 10 銘柄　　S安＝ 4 銘柄　(12月16日)",
+          "url": "https://kabutan.jp/stock/news?code=6324&b=n202612160916"
+        },
+        {
+          "datetime": "2026-12-16T12:02:00+09:00",
+          "category": "特集",
+          "title": "南陽 Research Memo（2）：炭鉱業から出発し、事業領域の拡大とM&Aで成長する総合機械商社",
+          "url": "https://kabutan.jp/stock/news?code=6324&b=n202612160589"
+        },
+        {
+          "datetime": "2026-12-10T16:41:20+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：ANYCOLOR、ハーモニック、ハピネットなど",
+          "url": "https://kabutan.jp/stock/news?code=6324&b=n202612101025"
+        },
+        {
+          "datetime": "2026-12-09T17:00:02+09:00",
+          "category": "特集",
+          "title": "レーティング日報【格上げ↑】　(12月9日)",
+          "url": "https://kabutan.jp/stock/news?code=6324&b=n202612091045"
+        },
+        {
+          "datetime": "2026-12-09T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1 KOKUSAI　ELECTRIC、ミライアル、ディスコなど",
+          "url": "https://kabutan.jp/stock/news?code=6324&b=n202612090116"
+        },
+        {
+          "datetime": "2026-12-04T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1レゾナック、ブイ・テクノロジー、三井金属など",
+          "url": "https://kabutan.jp/stock/news?code=6324&b=n202612040117"
+        },
+        {
+          "datetime": "2026-12-03T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1 meito、データHR、オンデックなど",
+          "url": "https://kabutan.jp/stock/news?code=6324&b=n202612030115"
+        },
+        {
+          "datetime": "2026-12-02T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1ビケンテクノ、データHR、小林製薬など",
+          "url": "https://kabutan.jp/stock/news?code=6324&b=n202612020116"
+        },
+        {
+          "datetime": "2026-12-01T17:00:00+09:00",
+          "category": "開示",
+          "title": "[Delayed]Financial Results for the 1st-Half of the Fiscal Year Ending March 31, 2027",
+          "url": "https://kabutan.jp/disclosures/pdf/20261201/140120261201590188/"
+        },
+        {
+          "datetime": "2026-11-30T14:00:00+09:00",
+          "category": "開示",
+          "title": "統合報告書「HDS REPORT 2026」日本語版公開のお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588216/"
+        },
+        {
+          "datetime": "2026-11-30T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1テラドローン、メイコー、日本マイクロニクスなど",
+          "url": "https://kabutan.jp/stock/news?code=6324&b=n202611300016"
+        }
+      ],
+      "factor": "直近の材料は12/9の東海東京インテリジェンス・ラボによる格上げ（ニュートラル→アウトパフォーム、目標株価6400円）。産業用ロボット・半導体製造装置向け精密減速機の受注増加が28年3月期も続くとして直近の株価下落は行き過ぎと評価しており、この見直し買いの流れが商いを伴って続いているとみられる。[ダイヤモンド・ザイ](https://diamond.jp/zai/articles/-/1076762)",
+      "factor_kind": "テーマ",
+      "rank": 8,
+      "sector_cluster": {
+        "sec33": "3600",
+        "name": "機械",
+        "size": 4,
+        "peers": [
+          {
+            "code": "6266",
+            "name": "タツモ",
+            "rank": 21,
+            "pct": 6.4,
+            "turnover_m": 920.5,
+            "has_disclosure": false
+          },
+          {
+            "code": "6268",
+            "name": "ナブテスコ",
+            "rank": 23,
+            "pct": 6.25,
+            "turnover_m": 8358.5,
+            "has_disclosure": true
+          },
+          {
+            "code": "6145",
+            "name": "NITTOKU",
+            "rank": 25,
+            "pct": 6.19,
+            "turnover_m": 2639.4,
+            "has_disclosure": false
+          }
+        ],
+        "leader_code": "6268",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "7238",
+      "name": "曙ブレーキ工業",
+      "market": "プライム",
+      "sec17": "6",
+      "sec17_name": "自動車・輸送機",
+      "sec33": "3700",
+      "sec33_name": "輸送用機器",
+      "scale_cat": "TOPIX Small 2",
+      "mcap_oku": 309,
+      "mcap_oku_exact": 309.45,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 12.87,
+      "pct5": 15.15,
+      "close": 114.0,
+      "adj_close": 114.0,
+      "prev_adj_close": 101.0,
+      "turnover_yen": 794547400,
+      "turnover_m": 794.5,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T15:45:00+09:00",
+          "category": "開示",
+          "title": "マザーサン グローバル インベストメンツ ビーブイによる当社株券等に対する公開買付けの開始予定に係る賛同等",
+          "url": "https://kabutan.jp/disclosures/pdf/20261216/140120261216597777/"
+        },
+        {
+          "datetime": "2026-11-25T15:30:00+09:00",
+          "category": "開示",
+          "title": "(Correction) Partial Correction of \"Borrowing for Refinancing, Full Repayment of Claims after Support, and Completion of the Business Turnaround Plan\"",
+          "url": "https://kabutan.jp/disclosures/pdf/20261125/140120261125585846/"
+        },
+        {
+          "datetime": "2026-11-25T15:30:00+09:00",
+          "category": "開示",
+          "title": "(訂正)「リファイナンス資金の借入及び支援後債権の完済、並びに事業再生計画期間終了に関するお知らせ」 の一部訂正に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261125/140120261125585790/"
+        },
+        {
+          "datetime": "2026-11-25T15:30:00+09:00",
+          "category": "開示",
+          "title": "(訂正)「2025年３月期第１四半期決算短信［日本基準］(連結)」 の一部訂正に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261125/140120261125585741/"
+        },
+        {
+          "datetime": "2026-11-25T15:30:00+09:00",
+          "category": "開示",
+          "title": "(訂正)「2025年３月期第３四半期決算短信［日本基準］(連結)」 の一部訂正に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261125/140120261125585719/"
+        },
+        {
+          "datetime": "2026-11-25T15:30:00+09:00",
+          "category": "開示",
+          "title": "(訂正)「2026年３月期第１四半期決算短信［日本基準］(連結)」 の一部訂正に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261125/140120261125585714/"
+        },
+        {
+          "datetime": "2026-11-25T15:30:00+09:00",
+          "category": "開示",
+          "title": "(訂正)「2026年３月期第３四半期決算短信［日本基準］(連結)」 の一部訂正に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261125/140120261125585667/"
+        },
+        {
+          "datetime": "2026-11-13T17:30:00+09:00",
+          "category": "開示",
+          "title": "[Delayed] Consolidated Financial Results FY2026 First Half (1H)",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261113580228/"
+        },
+        {
+          "datetime": "2026-11-12T15:00:00+09:00",
+          "category": "決算",
+          "title": "ブレーキ、上期経常が2.6倍増益で着地・7-9月期も12倍増益",
+          "url": "https://kabutan.jp/stock/news?code=7238&b=k202611120101"
+        },
+        {
+          "datetime": "2026-11-12T15:00:00+09:00",
+          "category": "開示",
+          "title": "2027年３月期第２四半期(中間期)決算説明会資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20261112/140120261112575278/"
+        },
+        {
+          "datetime": "2026-11-12T15:00:00+09:00",
+          "category": "開示",
+          "title": "Announcement Regarding Occurrence of an Event under Financial Covenants in Connection with a Loan and Lenders' Agreement to Waive Rights",
+          "url": "https://kabutan.jp/disclosures/pdf/20261112/140120261112575081/"
+        }
+      ],
+      "factor": "11/12開示の上期(4-9月)決算で経常利益が前年同期比2.6倍、7-9月期単体も12倍増益となったことを手掛かりにした値直しが続き、出来高を伴って上昇が加速したとみられる。[株探](https://s.kabutan.jp/news/k202611120101/)",
+      "factor_kind": "テーマ",
+      "rank": 9
+    },
+    {
+      "code": "8918",
+      "name": "ランド",
+      "market": "スタンダード",
+      "sec17": "17",
+      "sec17_name": "不動産",
+      "sec33": "8050",
+      "sec33_name": "不動産業",
+      "scale_cat": "TOPIX Small 2",
+      "mcap_oku": 138,
+      "mcap_oku_exact": 138.41,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 12.5,
+      "pct5": 12.5,
+      "close": 9.0,
+      "adj_close": 9.0,
+      "prev_adj_close": 8.0,
+      "turnover_yen": 1373683300,
+      "turnover_m": 1373.7,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-11-06T15:40:03+09:00",
+          "category": "５％",
+          "title": "ランドについて、Long Corridor Asset Management Limitedは保有割合が5％未満に減少したと報告 [変更報告書No.9]",
+          "url": "https://kabutan.jp/stock/news?code=8918&b=n202611061478"
+        },
+        {
+          "datetime": "2026-10-08T16:00:00+09:00",
+          "category": "決算",
+          "title": "ランド、上期経常が黒字浮上で着地・6-8月期は147倍増益",
+          "url": "https://kabutan.jp/stock/news?code=8918&b=k202610080041"
+        },
+        {
+          "datetime": "2026-10-08T16:00:00+09:00",
+          "category": "開示",
+          "title": "2027年２月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261008/140120261008547947/"
+        }
+      ],
+      "factor": "10/8開示の上期(3-8月)営業損益の黒字転換(6-8月期は経常利益147倍)を手掛かりに、値がさの低さから短期資金の物色を受けやすく、出来高を伴って値動きが大きくなったとみられる。[株探](https://s.kabutan.jp/news/k202610080041/)",
+      "factor_kind": "テーマ",
+      "rank": 10
+    },
+    {
+      "code": "3388",
+      "name": "明治電機工業",
+      "market": "プライム",
+      "sec17": "13",
+      "sec17_name": "商社・卸売",
+      "sec33": "6050",
+      "sec33_name": "卸売業",
+      "scale_cat": "TOPIX Small 2",
+      "mcap_oku": 273,
+      "mcap_oku_exact": 272.78,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 9.42,
+      "pct5": 12.43,
+      "close": 2161.0,
+      "adj_close": 2161.0,
+      "prev_adj_close": 1975.0,
+      "turnover_yen": 661474300,
+      "turnover_m": 661.5,
+      "disclosures": [
+        {
+          "time": "15:30",
+          "code": "3388",
+          "name": "明治電機",
+          "title": "特別利益の計上及び業績予想の修正並びに配当予想の修正に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261209593751.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        }
+      ],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T15:56:56+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：インテリW、フィットイージー、オハラなど",
+          "url": "https://kabutan.jp/stock/news?code=3388&b=n202612160983"
+        },
+        {
+          "datetime": "2026-12-16T15:31:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１６日＞（大引け）＝アセンテック、セルシード、明治電機工業など",
+          "url": "https://kabutan.jp/stock/news?code=3388&b=n202612160883"
+        },
+        {
+          "datetime": "2026-12-16T10:52:47+09:00",
+          "category": "材料",
+          "title": "明治電機---大幅続伸、特別利益計上に伴い配当予想を上方修正",
+          "url": "https://kabutan.jp/stock/news?code=3388&b=n202612160464"
+        },
+        {
+          "datetime": "2026-12-16T10:20:00+09:00",
+          "category": "材料",
+          "title": "明治電機工業が３連騰、２７年３月期最終利益予想及び期末配当予想を上方修正",
+          "url": "https://kabutan.jp/stock/news?code=3388&b=n202612160403"
+        },
+        {
+          "datetime": "2026-12-15T19:08:55+09:00",
+          "category": "注目",
+          "title": "★本日の【イチオシ決算】 ＦＥＡＳＹ、テクノフレ、オハラ (12月15日)",
+          "url": "https://kabutan.jp/stock/news?code=3388&b=n202612151156"
+        },
+        {
+          "datetime": "2026-12-15T17:05:20+09:00",
+          "category": "注目",
+          "title": "★本日の【サプライズ決算】速報 (12月15日)",
+          "url": "https://kabutan.jp/stock/news?code=3388&b=n202612151044"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "修正",
+          "title": "明治電機工業、今期最終を一転23％増益に上方修正・8期ぶり最高益、配当も23円増額",
+          "url": "https://kabutan.jp/stock/news?code=3388&b=k202612150010"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "Notice Concerning Recording of Extraordinary Income and Revisions to Earnings and Dividend Forecasts",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215597162/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "特別利益の計上及び業績予想の修正並びに配当予想の修正に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261209593751/"
+        },
+        {
+          "datetime": "2026-11-30T09:38:00+09:00",
+          "category": "材料",
+          "title": "ＪＢＣＣＨＤが大幅続落、明治電機工業などが保有株放出へ",
+          "url": "https://kabutan.jp/stock/news?code=3388&b=n202611300233"
+        },
+        {
+          "datetime": "2026-11-27T16:41:00+09:00",
+          "category": "材料",
+          "title": "ＪＢＣＣＨＤが株式売り出し決議、明治電機工業などが保有株売却",
+          "url": "https://kabutan.jp/stock/news?code=3388&b=n202611270987"
+        },
+        {
+          "datetime": "2026-11-27T16:00:00+09:00",
+          "category": "開示",
+          "title": "Notice Concerning Reduction of Cross-Shareholdings and Sale of Shares of JBCC Holdings Inc.",
+          "url": "https://kabutan.jp/disclosures/pdf/20261127/140120261127587714/"
+        }
+      ],
+      "factor": "12/15引け後、保有するJBCCホールディングス株式の売却益計上を柱に27年3月期純利益予想を27.3億円→35億円(28.2％上方修正、8期ぶり最高益)に引き上げ、通期配当も88円→111円に増額修正。特別利益と増配を好感した買いが続伸。[決算・配当予想の修正](https://www.release.tdnet.info/inbs/140120261209593751.pdf)",
+      "factor_kind": "開示",
+      "rank": 11,
+      "sector_cluster": {
+        "sec33": "6050",
+        "name": "卸売業",
+        "size": 2,
+        "peers": [
+          {
+            "code": "3565",
+            "name": "アセンテック",
+            "rank": 7,
+            "pct": 16.51,
+            "turnover_m": 765.2,
+            "has_disclosure": true
+          }
+        ],
+        "leader_code": "3565",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "7713",
+      "name": "シグマ光機",
+      "market": "スタンダード",
+      "sec17": "9",
+      "sec17_name": "電機・精密",
+      "sec33": "3750",
+      "sec33_name": "精密機器",
+      "scale_cat": "-",
+      "mcap_oku": 208,
+      "mcap_oku_exact": 207.93,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 8.22,
+      "pct5": 6.3,
+      "close": 2936.0,
+      "adj_close": 2936.0,
+      "prev_adj_close": 2713.0,
+      "turnover_yen": 279343900,
+      "turnover_m": 279.3,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-10-28T17:30:00+09:00",
+          "category": "市況",
+          "title": "明日の株式相場に向けて＝量子コンピューター関連が逆襲の株高へ",
+          "url": "https://kabutan.jp/stock/news?code=7713&b=n202610281163"
+        },
+        {
+          "datetime": "2026-10-28T15:32:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・２８日＞（大引け）＝オキサイド、シグマ光機、さくらネット、ＭＡＲＵＷＡ、エヌピーシーなど",
+          "url": "https://kabutan.jp/stock/news?code=7713&b=n202610280942"
+        },
+        {
+          "datetime": "2026-10-28T13:14:00+09:00",
+          "category": "材料",
+          "title": "オキサイド、シグマ光機など物色人気、量子コンピューター関連に動兆気配",
+          "url": "https://kabutan.jp/stock/news?code=7713&b=n202610280710"
+        },
+        {
+          "datetime": "2026-10-26T16:12:02+09:00",
+          "category": "５％",
+          "title": "シグマ光機について、光通信(株)は保有割合が5％未満に減少したと報告 [変更報告書No.4]",
+          "url": "https://kabutan.jp/stock/news?code=7713&b=n202610260801"
+        },
+        {
+          "datetime": "2026-10-20T16:08:02+09:00",
+          "category": "５％",
+          "title": "シグマ光機について、光通信(株)は保有割合が減少したと報告 [変更報告書No.3]",
+          "url": "https://kabutan.jp/stock/news?code=7713&b=n202610200869"
+        },
+        {
+          "datetime": "2026-10-17T19:30:00+09:00",
+          "category": "特集",
+          "title": "AI時代の電力問題に突破口、上昇旋風迫る「光電融合」関連株リスト ＜株探トップ特集＞",
+          "url": "https://kabutan.jp/stock/news?code=7713&b=n202610170196"
+        },
+        {
+          "datetime": "2026-10-17T09:00:00+09:00",
+          "category": "特集",
+          "title": "今週の【上場来高値銘柄】テクマト、ベイカレント、良品計画など60銘柄",
+          "url": "https://kabutan.jp/stock/news?code=7713&b=n202610170144"
+        },
+        {
+          "datetime": "2026-10-15T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2東武住販、クラスターT、セイファートなど",
+          "url": "https://kabutan.jp/stock/news?code=7713&b=n202610150128"
+        },
+        {
+          "datetime": "2026-10-14T17:30:00+09:00",
+          "category": "市況",
+          "title": "明日の株式相場に向けて＝投資マネー吸い寄せるレーザー関連株",
+          "url": "https://kabutan.jp/stock/news?code=7713&b=n202610141015"
+        }
+      ],
+      "factor": "光量子コンピューター分野と親和性が高い光学製品を手がけ、10/28に株探が量子コンピューター関連の動意株として取り上げた銘柄の一つ。米NSAのポスト量子暗号移行要請を機に同テーマの物色が再燃する中、連れ高が続いているとみられる。[株探](https://s.kabutan.jp/news/n202610280942/)",
+      "factor_kind": "テーマ",
+      "rank": 12
+    },
+    {
+      "code": "3415",
+      "name": "TOKYO BASE",
+      "market": "プライム",
+      "sec17": "14",
+      "sec17_name": "小売",
+      "sec33": "6100",
+      "sec33_name": "小売業",
+      "scale_cat": "TOPIX Small 2",
+      "mcap_oku": 145,
+      "mcap_oku_exact": 144.9,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 7.94,
+      "pct5": 6.92,
+      "close": 340.0,
+      "adj_close": 340.0,
+      "prev_adj_close": 315.0,
+      "turnover_yen": 877921200,
+      "turnover_m": 877.9,
+      "disclosures": [
+        {
+          "time": "15:30",
+          "code": "3415",
+          "name": "トウキョウベース",
+          "title": "2027年1月期 第3四半期決算短信〔日本基準〕（連結）",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215597060.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "15:50",
+          "code": "3415",
+          "name": "トウキョウベース",
+          "title": "2027年1月期 第3四半期 決算説明資料",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215597207.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        }
+      ],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T15:56:56+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：インテリW、フィットイージー、オハラなど",
+          "url": "https://kabutan.jp/stock/news?code=3415&b=n202612160983"
+        },
+        {
+          "datetime": "2026-12-16T15:31:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１６日＞（大引け）＝アセンテック、セルシード、明治電機工業など",
+          "url": "https://kabutan.jp/stock/news?code=3415&b=n202612160883"
+        },
+        {
+          "datetime": "2026-12-16T11:32:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１６日＞（前引け）＝オハラ、Ｔ－ＢＡＳＥ、ＦＥＡＳＹ",
+          "url": "https://kabutan.jp/stock/news?code=3415&b=n202612160539"
+        },
+        {
+          "datetime": "2026-12-16T10:37:53+09:00",
+          "category": "材料",
+          "title": "ＴＯＫＹＯＢＡＳＥ---大幅反発、8-10月期の増益率はやや加速で安心感",
+          "url": "https://kabutan.jp/stock/news?code=3415&b=n202612160442"
+        },
+        {
+          "datetime": "2026-12-16T10:08:00+09:00",
+          "category": "材料",
+          "title": "Ｔ－ＢＡＳＥが切り返し急、インバウンド需要追い風に８～１０月期営業益１８％増",
+          "url": "https://kabutan.jp/stock/news?code=3415&b=n202612160387"
+        },
+        {
+          "datetime": "2026-12-15T15:50:00+09:00",
+          "category": "開示",
+          "title": "Q3 Financial Results Briefing Material for the Fiscal Year Ending January 2027",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215597216/"
+        },
+        {
+          "datetime": "2026-12-15T15:50:00+09:00",
+          "category": "開示",
+          "title": "2027年1月期 第3四半期 決算説明資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215597207/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "決算",
+          "title": "Ｔ－ＢＡＳＥ、2-10月期(3Q累計)経常が26％増益で着地・8-10月期も4％増益",
+          "url": "https://kabutan.jp/stock/news?code=3415&b=k202612150042"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "Summary of Consolidated Financial Results for the Nine Months Ended October 31, 2026",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215597170/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年1月期 第3四半期決算短信〔日本基準〕（連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215597060/"
+        },
+        {
+          "datetime": "2026-12-14T19:24:21+09:00",
+          "category": "注目",
+          "title": "★本日の【イチオシ決算】 山王、グッドコムＡ、楽待 (12月14日)",
+          "url": "https://kabutan.jp/stock/news?code=3415&b=n202612141112"
+        },
+        {
+          "datetime": "2026-12-14T17:05:46+09:00",
+          "category": "注目",
+          "title": "★本日の【サプライズ決算】速報 (12月14日)",
+          "url": "https://kabutan.jp/stock/news?code=3415&b=n202612140996"
+        }
+      ],
+      "factor": "15日引け後発表の27年1月期3Q累計決算で営業利益11.6億円(+10.3%)、8-10月期は増益率+18.1%に加速。インバウンド需要の伸びと値引き販売の減少が寄与し、経常進捗率55.1%は過去4年平均を上回った。売られ過ぎ感の反動も重なり急反発。[株探](https://s.kabutan.jp/news/n202612160442/)",
+      "factor_kind": "開示",
+      "rank": 13
+    },
+    {
+      "code": "6753",
+      "name": "シャープ",
+      "market": "プライム",
+      "sec17": "9",
+      "sec17_name": "電機・精密",
+      "sec33": "3650",
+      "sec33_name": "電気機器",
+      "scale_cat": "TOPIX Small 1",
+      "mcap_oku": 2922,
+      "mcap_oku_exact": 2921.88,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 7.91,
+      "pct5": 6.13,
+      "close": 450.0,
+      "adj_close": 450.0,
+      "prev_adj_close": 417.0,
+      "turnover_yen": 3476937800,
+      "turnover_m": 3476.9,
+      "disclosures": [
+        {
+          "time": "15:30",
+          "code": "6753",
+          "name": "シャープ",
+          "title": "固定資産の譲渡及び特別利益の計上に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215597067.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        }
+      ],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T15:56:56+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：インテリW、フィットイージー、オハラなど",
+          "url": "https://kabutan.jp/stock/news?code=6753&b=n202612160983"
+        },
+        {
+          "datetime": "2026-12-16T11:06:21+09:00",
+          "category": "材料",
+          "title": "シャープ---大幅反発、亀山第2工場の売買契約をルネサスと締結",
+          "url": "https://kabutan.jp/stock/news?code=6753&b=n202612160494"
+        },
+        {
+          "datetime": "2026-12-16T10:10:00+09:00",
+          "category": "材料",
+          "title": "シャープは反発、亀山第２工場売却で特別利益８２４億円計上へ",
+          "url": "https://kabutan.jp/stock/news?code=6753&b=n202612160389"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "Notice Regarding the Transfer of Fixed Assets and Recording of Extraordinary Income",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215597074/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "固定資産の譲渡及び特別利益の計上に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215597067/"
+        },
+        {
+          "datetime": "2026-11-19T19:30:00+09:00",
+          "category": "特集",
+          "title": "2027年有望テーマ「LED照明」急増へ、蛍光灯禁止で要注目の6銘柄 ＜株探トップ特集＞",
+          "url": "https://kabutan.jp/stock/news?code=6753&b=n202611191251"
+        },
+        {
+          "datetime": "2026-11-19T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1 Zenmu、PILLAR、KOKUSAI　ELECTRICなど",
+          "url": "https://kabutan.jp/stock/news?code=6753&b=n202611190134"
+        },
+        {
+          "datetime": "2026-11-12T11:00:00+09:00",
+          "category": "開示",
+          "title": "Notice Regarding the Transfer of Fixed Assets and Recording of Extraordinary Income",
+          "url": "https://kabutan.jp/disclosures/pdf/20261112/140120261112575196/"
+        },
+        {
+          "datetime": "2026-11-12T11:00:00+09:00",
+          "category": "開示",
+          "title": "固定資産の譲渡及び特別利益の計上に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261112/140120261112575156/"
+        },
+        {
+          "datetime": "2026-11-12T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2シンデンハイテックス、加地テック、北陸電気工業など",
+          "url": "https://kabutan.jp/stock/news?code=6753&b=n202611120112"
+        },
+        {
+          "datetime": "2026-11-11T17:00:00+09:00",
+          "category": "特集",
+          "title": "レーティング日報【弱気継続】　(11月11日)",
+          "url": "https://kabutan.jp/stock/news?code=6753&b=n202611111233"
+        }
+      ],
+      "factor": "亀山第2工場(三重)の土地・建物をルネサスに850億円で譲渡する契約を12/15開示。28年3月期1Qに固定資産売却益824億円を特別利益計上する見込みとなり、財務体質改善への見方から買いが優勢に。両社は次世代技術開発での協業検討も表明。[株探](https://s.kabutan.jp/news/n202612160389/)",
+      "factor_kind": "開示",
+      "rank": 14,
+      "sector_cluster": {
+        "sec33": "3650",
+        "name": "電気機器",
+        "size": 3,
+        "peers": [
+          {
+            "code": "6479",
+            "name": "ミネベアミツミ",
+            "rank": 27,
+            "pct": 5.41,
+            "turnover_m": 21591.0,
+            "has_disclosure": false
+          },
+          {
+            "code": "6525",
+            "name": "KOKUSAI ELECTRIC",
+            "rank": 29,
+            "pct": 5.25,
+            "turnover_m": 59580.6,
+            "has_disclosure": false
+          }
+        ],
+        "leader_code": "6753",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "4398",
+      "name": "ブロードバンドセキュリティ",
+      "market": "スタンダード",
+      "sec17": "10",
+      "sec17_name": "情報通信・サービスその他",
+      "sec33": "5250",
+      "sec33_name": "情報･通信業",
+      "scale_cat": "-",
+      "mcap_oku": 136,
+      "mcap_oku_exact": 136.13,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 7.84,
+      "pct5": 17.11,
+      "close": 3080.0,
+      "adj_close": 3080.0,
+      "prev_adj_close": 2856.0,
+      "turnover_yen": 398233500,
+      "turnover_m": 398.2,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T15:30:00+09:00",
+          "category": "開示",
+          "title": "タイにおける合弁会社設立に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261216/140120261216597724/"
+        },
+        {
+          "datetime": "2026-11-12T18:03:25+09:00",
+          "category": "注目",
+          "title": "★本日の【サプライズ決算】続報 (11月12日)",
+          "url": "https://kabutan.jp/stock/news?code=4398&b=n202611121167"
+        },
+        {
+          "datetime": "2026-11-12T16:30:00+09:00",
+          "category": "開示",
+          "title": "2027年６月期　第1四半期決算短信〔日本基準〕（非連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261112/140120261112574893/"
+        },
+        {
+          "datetime": "2026-11-12T16:30:00+09:00",
+          "category": "開示",
+          "title": "2027年６月期　第１四半期決算説明資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20261112/140120261111574394/"
+        },
+        {
+          "datetime": "2026-11-12T16:30:00+09:00",
+          "category": "決算",
+          "title": "ＢＢＳｅｃ、7-9月期(1Q)経常は3.4倍増益で着地",
+          "url": "https://kabutan.jp/stock/news?code=4398&b=k202611120455"
+        },
+        {
+          "datetime": "2026-11-12T13:00:00+09:00",
+          "category": "開示",
+          "title": "「Gomez資産運用会社サイトランキング2026」の発表について",
+          "url": "https://kabutan.jp/disclosures/pdf/20261112/140120261112574843/"
+        },
+        {
+          "datetime": "2026-11-05T11:00:00+09:00",
+          "category": "開示",
+          "title": "AIの安全な活用を総合的に支援する「AIセキュリティコンサルティング」を提供開始",
+          "url": "https://kabutan.jp/disclosures/pdf/20261105/140120261104564782/"
+        },
+        {
+          "datetime": "2026-10-30T11:23:00+09:00",
+          "category": "材料",
+          "title": "＜みんかぶ・個人投資家の予想から＞＝「売り予想数上昇」５位にＢＢＳｅｃ",
+          "url": "https://kabutan.jp/stock/news?code=4398&b=n202610300647"
+        },
+        {
+          "datetime": "2026-10-29T15:15:00+09:00",
+          "category": "開示",
+          "title": "国内で相次ぐ不正アクセスを受け、BBSecが「見えないセキュリティリスク」の可視化と対策強化を提言",
+          "url": "https://kabutan.jp/disclosures/pdf/20261029/140120261029559641/"
+        },
+        {
+          "datetime": "2026-10-27T15:40:04+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 17 銘柄　　S安＝ 0 銘柄　(10月27日)",
+          "url": "https://kabutan.jp/stock/news?code=4398&b=n202610270859"
+        }
+      ],
+      "factor": "11/12発表の1Q(7-9月)決算は経常利益が前年同期比3.4倍の5100万円に伸び、これを好感した買いが続いている様子。全国銀行協会の情報漏えい公表(12/10)などサイバー攻撃関連の報道が相次ぎ、セキュリティ関連株への連想買いも入ったとみられる。",
+      "factor_kind": "テーマ",
+      "rank": 15,
+      "sector_cluster": {
+        "sec33": "5250",
+        "name": "情報･通信業",
+        "size": 8,
+        "peers": [
+          {
+            "code": "4847",
+            "name": "インテリジェント ウェイブ",
+            "rank": 1,
+            "pct": 23.11,
+            "turnover_m": 18.5,
+            "has_disclosure": true
+          },
+          {
+            "code": "3624",
+            "name": "アクセルマーク",
+            "rank": 3,
+            "pct": 20.59,
+            "turnover_m": 1974.3,
+            "has_disclosure": false
+          },
+          {
+            "code": "584A",
+            "name": "LiNKX",
+            "rank": 16,
+            "pct": 7.6,
+            "turnover_m": 140.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "9984",
+            "name": "ソフトバンクグループ",
+            "rank": 17,
+            "pct": 7.23,
+            "turnover_m": 497652.1,
+            "has_disclosure": false
+          },
+          {
+            "code": "3810",
+            "name": "サイバーステップホールディングス",
+            "rank": 22,
+            "pct": 6.3,
+            "turnover_m": 146.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "5572",
+            "name": "Ridge−i",
+            "rank": 26,
+            "pct": 6.07,
+            "turnover_m": 450.5,
+            "has_disclosure": false
+          },
+          {
+            "code": "4376",
+            "name": "くふうカンパニーホールディングス",
+            "rank": 28,
+            "pct": 5.39,
+            "turnover_m": 13.8,
+            "has_disclosure": true
+          }
+        ],
+        "leader_code": "4847",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "584A",
+      "name": "LiNKX",
+      "market": "グロース",
+      "sec17": "10",
+      "sec17_name": "情報通信・サービスその他",
+      "sec33": "5250",
+      "sec33_name": "情報･通信業",
+      "scale_cat": "-",
+      "mcap_oku": 119,
+      "mcap_oku_exact": 118.78,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 7.6,
+      "pct5": 4.6,
+      "close": 1684.0,
+      "adj_close": 1684.0,
+      "prev_adj_close": 1565.0,
+      "turnover_yen": 140567600,
+      "turnover_m": 140.6,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-11-13T15:30:00+09:00",
+          "category": "決算",
+          "title": "ＬｉＮＫＸ、7-9月期(1Q)経常は1.3億円で着地",
+          "url": "https://kabutan.jp/stock/news?code=584A&b=k202611130275"
+        },
+        {
+          "datetime": "2026-11-13T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年6月期第1四半期 決算説明資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261111573880/"
+        },
+        {
+          "datetime": "2026-11-13T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年6月期第1四半期 決算短信〔日本基準〕（非連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261111573800/"
+        },
+        {
+          "datetime": "2026-10-20T10:06:00+09:00",
+          "category": "材料",
+          "title": "ＬｉＮＫＸは軟調、利用する外部サービスで不正アクセス",
+          "url": "https://kabutan.jp/stock/news?code=584A&b=n202610200360"
+        },
+        {
+          "datetime": "2026-10-19T18:00:00+09:00",
+          "category": "開示",
+          "title": "Studio株式会社で発生した不正アクセスに伴う個人情報漏えいの可能性に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261019/140120261019553109/"
+        },
+        {
+          "datetime": "2026-10-08T17:00:00+09:00",
+          "category": "開示",
+          "title": "当社株式の貸借銘柄選定に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261008/140120261008547794/"
+        },
+        {
+          "datetime": "2026-09-29T15:36:00+09:00",
+          "category": "開示",
+          "title": "コーポレート・ガバナンスに関する報告書 2026/09/29",
+          "url": "https://kabutan.jp/disclosures/pdf/20260929/140120260924539823/"
+        },
+        {
+          "datetime": "2026-09-29T15:33:00+09:00",
+          "category": "開示",
+          "title": "定款 2026/09/29",
+          "url": "https://kabutan.jp/disclosures/pdf/20260929/140120260925540489/"
+        },
+        {
+          "datetime": "2026-09-29T15:30:00+09:00",
+          "category": "開示",
+          "title": "事業計画及び成長可能性に関する事項",
+          "url": "https://kabutan.jp/disclosures/pdf/20260929/140120260925540462/"
+        },
+        {
+          "datetime": "2026-09-29T15:30:00+09:00",
+          "category": "開示",
+          "title": "支配株主等に関する事項について",
+          "url": "https://kabutan.jp/disclosures/pdf/20260929/140120260925540456/"
+        },
+        {
+          "datetime": "2026-09-07T08:00:00+09:00",
+          "category": "開示",
+          "title": "第6回定時株主総会の招集に際しての電子提供措置事項",
+          "url": "https://kabutan.jp/disclosures/pdf/20260907/140120260903531447/"
+        },
+        {
+          "datetime": "2026-09-07T08:00:00+09:00",
+          "category": "開示",
+          "title": "第6回定時株主総会招集ご通知",
+          "url": "https://kabutan.jp/disclosures/pdf/20260907/140120260902530835/"
+        }
+      ],
+      "factor": "11/13発表の1Q(7-9月)決算は経常利益1.36億円で通期計画の19%まで進捗し、前四半期から増益だったことが一因とみられるほか、値動きの軽い新興市場の中小型グロース株として短期資金の物色が集中した面もありそうだ。",
+      "factor_kind": "テーマ",
+      "rank": 16,
+      "sector_cluster": {
+        "sec33": "5250",
+        "name": "情報･通信業",
+        "size": 8,
+        "peers": [
+          {
+            "code": "4847",
+            "name": "インテリジェント ウェイブ",
+            "rank": 1,
+            "pct": 23.11,
+            "turnover_m": 18.5,
+            "has_disclosure": true
+          },
+          {
+            "code": "3624",
+            "name": "アクセルマーク",
+            "rank": 3,
+            "pct": 20.59,
+            "turnover_m": 1974.3,
+            "has_disclosure": false
+          },
+          {
+            "code": "4398",
+            "name": "ブロードバンドセキュリティ",
+            "rank": 15,
+            "pct": 7.84,
+            "turnover_m": 398.2,
+            "has_disclosure": false
+          },
+          {
+            "code": "9984",
+            "name": "ソフトバンクグループ",
+            "rank": 17,
+            "pct": 7.23,
+            "turnover_m": 497652.1,
+            "has_disclosure": false
+          },
+          {
+            "code": "3810",
+            "name": "サイバーステップホールディングス",
+            "rank": 22,
+            "pct": 6.3,
+            "turnover_m": 146.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "5572",
+            "name": "Ridge−i",
+            "rank": 26,
+            "pct": 6.07,
+            "turnover_m": 450.5,
+            "has_disclosure": false
+          },
+          {
+            "code": "4376",
+            "name": "くふうカンパニーホールディングス",
+            "rank": 28,
+            "pct": 5.39,
+            "turnover_m": 13.8,
+            "has_disclosure": true
+          }
+        ],
+        "leader_code": "4847",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "9984",
+      "name": "ソフトバンクグループ",
+      "market": "プライム",
+      "sec17": "10",
+      "sec17_name": "情報通信・サービスその他",
+      "sec33": "5250",
+      "sec33_name": "情報･通信業",
+      "scale_cat": "TOPIX Core30",
+      "mcap_oku": 214636,
+      "mcap_oku_exact": 214635.89,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 7.23,
+      "pct5": 14.12,
+      "close": 3766.0,
+      "adj_close": 3766.0,
+      "prev_adj_close": 3512.0,
+      "turnover_yen": 497652147600,
+      "turnover_m": 497652.1,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T13:09:00+09:00",
+          "category": "材料",
+          "title": "ソフトバンクＧは後場に上げ足加速、アンソロピック効果とオープンＡＩの早期上場観測も追い風",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612160675"
+        },
+        {
+          "datetime": "2026-12-15T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1レーザーテック、ヤマトモビM、楽天銀行など",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612150134"
+        },
+        {
+          "datetime": "2026-12-14T15:51:22+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：エターナルG、ACCESS、シルバーライフなど",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612140852"
+        },
+        {
+          "datetime": "2026-12-14T14:14:09+09:00",
+          "category": "材料",
+          "title": "ソフトバンクＧ---大幅反発、オープンAIの来年上半期IPO計画報道など材料視",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612140688"
+        },
+        {
+          "datetime": "2026-12-11T17:39:00+09:00",
+          "category": "市況",
+          "title": "来週の株式相場に向けて＝ＡＩ株不安が再燃、米オラクルやマイクロン決算など注目",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612111199"
+        },
+        {
+          "datetime": "2026-12-11T09:30:00+09:00",
+          "category": "材料",
+          "title": "ソフトバンクＧなどＡＩ・半導体株が大幅安、データセンター建設への警戒感高まる",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612110407"
+        },
+        {
+          "datetime": "2026-12-11T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1大村紙業、インフォメティス、ANYCOLORなど",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612110161"
+        },
+        {
+          "datetime": "2026-12-10T12:31:00+09:00",
+          "category": "材料",
+          "title": "アドテストが下げ転換、ネオクラウドの投資計画巡る懸念再燃しＡＩ・半導体関連に売り圧力",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612100614"
+        },
+        {
+          "datetime": "2026-12-08T17:30:00+09:00",
+          "category": "市況",
+          "title": "明日の株式相場に向けて＝エッジ・セキュリティーの伏流「バーコード関連」",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612081111"
+        },
+        {
+          "datetime": "2026-12-08T13:35:00+09:00",
+          "category": "材料",
+          "title": "＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」２位にソフトバンクＧ",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612080710"
+        },
+        {
+          "datetime": "2026-12-06T09:15:00+09:00",
+          "category": "市況",
+          "title": "【杉村富生の短期相場観測】 ─売られすぎ銘柄の猛反騰劇！",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612060029"
+        },
+        {
+          "datetime": "2026-12-05T08:50:00+09:00",
+          "category": "注目",
+          "title": "今週の【話題株ダイジェスト】 ユビＡＩ、児玉化、Ｈｍｃｏｍｍ (11月30日～12月4日)",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612050144"
+        }
+      ],
+      "factor": "12/16、米アンソロピックの株価が3日続伸し上場来高値を更新したことに連想した買いに加え、出資先オープンAIが来年早々のIPO実現へ準備を進めていると伝わったことも追い風となり、後場に上げ足を加速した。[株探](https://s.kabutan.jp/news/n202612160675/)",
+      "factor_kind": "報道",
+      "rank": 17,
+      "sector_cluster": {
+        "sec33": "5250",
+        "name": "情報･通信業",
+        "size": 8,
+        "peers": [
+          {
+            "code": "4847",
+            "name": "インテリジェント ウェイブ",
+            "rank": 1,
+            "pct": 23.11,
+            "turnover_m": 18.5,
+            "has_disclosure": true
+          },
+          {
+            "code": "3624",
+            "name": "アクセルマーク",
+            "rank": 3,
+            "pct": 20.59,
+            "turnover_m": 1974.3,
+            "has_disclosure": false
+          },
+          {
+            "code": "4398",
+            "name": "ブロードバンドセキュリティ",
+            "rank": 15,
+            "pct": 7.84,
+            "turnover_m": 398.2,
+            "has_disclosure": false
+          },
+          {
+            "code": "584A",
+            "name": "LiNKX",
+            "rank": 16,
+            "pct": 7.6,
+            "turnover_m": 140.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "3810",
+            "name": "サイバーステップホールディングス",
+            "rank": 22,
+            "pct": 6.3,
+            "turnover_m": 146.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "5572",
+            "name": "Ridge−i",
+            "rank": 26,
+            "pct": 6.07,
+            "turnover_m": 450.5,
+            "has_disclosure": false
+          },
+          {
+            "code": "4376",
+            "name": "くふうカンパニーホールディングス",
+            "rank": 28,
+            "pct": 5.39,
+            "turnover_m": 13.8,
+            "has_disclosure": true
+          }
+        ],
+        "leader_code": "4847",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "319A",
+      "name": "技術承継機構",
+      "market": "グロース",
+      "sec17": "3",
+      "sec17_name": "建設・資材",
+      "sec33": "3550",
+      "sec33_name": "金属製品",
+      "scale_cat": "-",
+      "mcap_oku": 1566,
+      "mcap_oku_exact": 1565.72,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 7.21,
+      "pct5": 6.82,
+      "close": 17700.0,
+      "adj_close": 17700.0,
+      "prev_adj_close": 16510.0,
+      "turnover_yen": 1301945000,
+      "turnover_m": 1301.9,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-11-30T09:30:00+09:00",
+          "category": "材料",
+          "title": "技術承継機構はしっかり、樹木粉砕機・農業用ポンプメーカーのカルイをグループ化",
+          "url": "https://kabutan.jp/stock/news?code=319A&b=n202611300222"
+        },
+        {
+          "datetime": "2026-11-27T16:00:00+09:00",
+          "category": "開示",
+          "title": "Acquisition of Shares of KARUI Co., Ltd.",
+          "url": "https://kabutan.jp/disclosures/pdf/20261127/140120261126587244/"
+        },
+        {
+          "datetime": "2026-11-27T16:00:00+09:00",
+          "category": "開示",
+          "title": "当社連結子会社による株式会社カルイの株式の取得(連結子会社化)に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261127/140120261126587243/"
+        },
+        {
+          "datetime": "2026-11-25T15:39:46+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:DWTIが大幅続伸、技術承継機構が大幅反落",
+          "url": "https://kabutan.jp/stock/news?code=319A&b=n202611250899"
+        },
+        {
+          "datetime": "2026-11-25T14:01:09+09:00",
+          "category": "材料",
+          "title": "技術承継機構---大幅反落、プラスチックホック製造の武田精機を子会社化も地合い悪化で売られる",
+          "url": "https://kabutan.jp/stock/news?code=319A&b=n202611250721"
+        },
+        {
+          "datetime": "2026-11-25T09:12:00+09:00",
+          "category": "材料",
+          "title": "技術承継機構は反落、武田精機をグループ化も買い向かう姿勢限定的",
+          "url": "https://kabutan.jp/stock/news?code=319A&b=n202611250292"
+        },
+        {
+          "datetime": "2026-11-24T16:40:00+09:00",
+          "category": "材料",
+          "title": "技術承継機構、プラスチックホック製造の武田精機をグループ化　１２月中旬に株式取得",
+          "url": "https://kabutan.jp/stock/news?code=319A&b=n202611241069"
+        },
+        {
+          "datetime": "2026-11-24T16:00:00+09:00",
+          "category": "開示",
+          "title": "Acquisition of Shares of TAKEDA SEIKI CO., LTD.",
+          "url": "https://kabutan.jp/disclosures/pdf/20261124/140120261123584554/"
+        },
+        {
+          "datetime": "2026-11-24T16:00:00+09:00",
+          "category": "開示",
+          "title": "当社連結子会社による武田精機株式会社の株式の取得(連結子会社化)に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261124/140120261123584553/"
+        },
+        {
+          "datetime": "2026-11-18T19:30:00+09:00",
+          "category": "特集",
+          "title": "官民投資＆法整備で加速！夢のエネルギー「核融合発電」関連総ざらい ＜株探トップ特集＞",
+          "url": "https://kabutan.jp/stock/news?code=319A&b=n202611181221"
+        }
+      ],
+      "factor": "11月27日に農業用ポンプ・粉砕機メーカーのカルイを子会社化すると発表、取引実行は12月中旬の予定となっており、連続M&Aの進捗期待を手掛かりに値を切り上げたとみられる。[株探](https://s.kabutan.jp/news/n202611300222/)",
+      "factor_kind": "テーマ",
+      "rank": 18
+    },
+    {
+      "code": "4234",
+      "name": "サンエー化研",
+      "market": "スタンダード",
+      "sec17": "4",
+      "sec17_name": "素材・化学",
+      "sec33": "3200",
+      "sec33_name": "化学",
+      "scale_cat": "-",
+      "mcap_oku": 115,
+      "mcap_oku_exact": 114.65,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 7.03,
+      "pct5": 8.9,
+      "close": 1187.0,
+      "adj_close": 1187.0,
+      "prev_adj_close": 1109.0,
+      "turnover_yen": 128147500,
+      "turnover_m": 128.1,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-08T14:00:00+09:00",
+          "category": "開示",
+          "title": "第118期（2027年3月期）中間決算説明会資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20261208/140120261208593147/"
+        },
+        {
+          "datetime": "2026-12-03T19:40:00+09:00",
+          "category": "特集",
+          "title": "26年7-9月期【利益倍増】企業はこれだ！〔第4弾〕 36社選出 ＜成長株特集＞",
+          "url": "https://kabutan.jp/stock/news?code=4234&b=n202612031202"
+        },
+        {
+          "datetime": "2026-11-14T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1ブイ・テクノロジー、オイシックス、セグエグループなど",
+          "url": "https://kabutan.jp/stock/news?code=4234&b=n202611140176"
+        },
+        {
+          "datetime": "2026-11-13T15:40:23+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 15 銘柄　　S安＝ 6 銘柄　(11月13日)",
+          "url": "https://kabutan.jp/stock/news?code=4234&b=n202611131146"
+        },
+        {
+          "datetime": "2026-11-13T13:11:00+09:00",
+          "category": "材料",
+          "title": "サンエー化研は後場Ｓ高、電子部品用途の受注好調で通期業績予想を上方修正",
+          "url": "https://kabutan.jp/stock/news?code=4234&b=n202611130865"
+        },
+        {
+          "datetime": "2026-11-13T12:00:00+09:00",
+          "category": "決算",
+          "title": "サンエー化研、今期経常を36％上方修正・最高益予想を上乗せ",
+          "url": "https://kabutan.jp/stock/news?code=4234&b=k202611130025"
+        },
+        {
+          "datetime": "2026-11-13T12:00:00+09:00",
+          "category": "開示",
+          "title": "業績予想の修正に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261026556193/"
+        },
+        {
+          "datetime": "2026-11-13T12:00:00+09:00",
+          "category": "開示",
+          "title": "2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261026555708/"
+        },
+        {
+          "datetime": "2026-10-28T12:00:00+09:00",
+          "category": "修正",
+          "title": "サンエー化研、今期配当を6円増額修正",
+          "url": "https://kabutan.jp/stock/news?code=4234&b=k202610280007"
+        },
+        {
+          "datetime": "2026-10-28T12:00:00+09:00",
+          "category": "開示",
+          "title": "剰余金の配当(中間配当)及び期末配当予想の修正に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261028/140120261028557442/"
+        },
+        {
+          "datetime": "2026-10-12T19:30:00+09:00",
+          "category": "特集",
+          "title": "利益成長“青天井”銘柄リスト【総集編】第4弾 42社選出 ＜成長株特集＞",
+          "url": "https://kabutan.jp/stock/news?code=4234&b=n202610120039"
+        },
+        {
+          "datetime": "2026-09-25T13:00:00+09:00",
+          "category": "開示",
+          "title": "従業員に対する譲渡制限付株式としての自己株式処分にお関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20260925/140120260925540172/"
+        }
+      ],
+      "factor": "データセンター・車載向け電子部品保護フィルムや両面テープ用剥離紙の需要拡大で増益が続き、7-9月期経常益は前年比3.8倍の2四半期連続最高益。11/13の中間決算で通期経常益予想を22億円→30億円に再増額し、[株探](https://s.kabutan.jp/news/n202612031202/)の成長株特集でも上位に選出され物色が継続しているとみられる。",
+      "factor_kind": "テーマ",
+      "rank": 19
+    },
+    {
+      "code": "2216",
+      "name": "カンロ",
+      "market": "スタンダード",
+      "sec17": "1",
+      "sec17_name": "食品",
+      "sec33": "3050",
+      "sec33_name": "食料品",
+      "scale_cat": "-",
+      "mcap_oku": 739,
+      "mcap_oku_exact": 739.48,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 6.64,
+      "pct5": 65.14,
+      "close": 1800.0,
+      "adj_close": 1800.0,
+      "prev_adj_close": 1688.0,
+      "turnover_yen": 1176704800,
+      "turnover_m": 1176.7,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-15T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2カンロ、スバル興業、オービスなど",
+          "url": "https://kabutan.jp/stock/news?code=2216&b=n202612150140"
+        },
+        {
+          "datetime": "2026-12-12T08:50:00+09:00",
+          "category": "注目",
+          "title": "今週の【話題株ダイジェスト】 モンラボ、ＨｉＪｏＪｏ、シンバイオ (12月7日～11日)",
+          "url": "https://kabutan.jp/stock/news?code=2216&b=n202612120129"
+        },
+        {
+          "datetime": "2026-12-12T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2スバル興業、カンロ、タイミーなど",
+          "url": "https://kabutan.jp/stock/news?code=2216&b=n202612120092"
+        },
+        {
+          "datetime": "2026-12-12T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2スバル興業、カンロ、タイミーなど",
+          "url": "https://kabutan.jp/stock/news?code=2216&b=n202612120091"
+        },
+        {
+          "datetime": "2026-12-11T15:59:30+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：スバル興、カンロ、アインHD",
+          "url": "https://kabutan.jp/stock/news?code=2216&b=n202612111032"
+        },
+        {
+          "datetime": "2026-12-11T15:40:06+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 5 銘柄　　S安＝ 4 銘柄　(12月11日)",
+          "url": "https://kabutan.jp/stock/news?code=2216&b=n202612110980"
+        },
+        {
+          "datetime": "2026-12-11T10:30:35+09:00",
+          "category": "材料",
+          "title": "カンロ---ストップ高買い気配、前日には米子会社の経営体制強化など発表しているが",
+          "url": "https://kabutan.jp/stock/news?code=2216&b=n202612110483"
+        },
+        {
+          "datetime": "2026-11-16T13:30:00+09:00",
+          "category": "開示",
+          "title": "組織変更及び執行役員の異動並びに経営体制の件",
+          "url": "https://kabutan.jp/disclosures/pdf/20261116/140120261113580027/"
+        },
+        {
+          "datetime": "2026-11-13T13:30:00+09:00",
+          "category": "開示",
+          "title": "[Delayed] Supplementary Materials: Financial Results for the Nine Months Ended September 30, 2026",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261112576210/"
+        },
+        {
+          "datetime": "2026-11-13T13:30:00+09:00",
+          "category": "開示",
+          "title": "[Delayed] Consolidated Financial Results for the Nine Months Ended September 30, 2026 [Japanese GAAP]",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261112576176/"
+        },
+        {
+          "datetime": "2026-10-30T13:30:00+09:00",
+          "category": "決算",
+          "title": "カンロ、1-9月期(3Q累計)経常が21％減益で着地・7-9月期も26％減益",
+          "url": "https://kabutan.jp/stock/news?code=2216&b=k202610300057"
+        },
+        {
+          "datetime": "2026-10-30T13:30:00+09:00",
+          "category": "開示",
+          "title": "[Summary] Supplementary Materials: Financial Results for the Nine Months Ended September 30, 2026",
+          "url": "https://kabutan.jp/disclosures/pdf/20261030/140120261029559519/"
+        }
+      ],
+      "factor": "7-11日の週に米子会社の経営体制強化を発表したことを機にM&A・再編思惑が強まり[株探](https://s.kabutan.jp/news/n202612120129/)ストップ高を交えて急伸。14日終値は1706円(前日比+256円)まで買われ、本日の上げも同じ思惑を背景にした動きの継続とみられる。[株探](https://s.kabutan.jp/news/n202612150140/)",
+      "factor_kind": "テーマ",
+      "rank": 20
+    },
+    {
+      "code": "6266",
+      "name": "タツモ",
+      "market": "プライム",
+      "sec17": "8",
+      "sec17_name": "機械",
+      "sec33": "3600",
+      "sec33_name": "機械",
+      "scale_cat": "TOPIX Small 2",
+      "mcap_oku": 417,
+      "mcap_oku_exact": 416.86,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 6.4,
+      "pct5": 8.82,
+      "close": 2876.0,
+      "adj_close": 2876.0,
+      "prev_adj_close": 2703.0,
+      "turnover_yen": 920484500,
+      "turnover_m": 920.5,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-04T09:53:02+09:00",
+          "category": "５％",
+          "title": "タツモについて、三井住友トラスト・アセットマネジメントは保有割合が5％未満に減少したと報告 [変更報告書No.7]",
+          "url": "https://kabutan.jp/stock/news?code=6266&b=n202612040393"
+        },
+        {
+          "datetime": "2026-11-24T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1ソフトバンクグループ、三井金属、イビデンなど",
+          "url": "https://kabutan.jp/stock/news?code=6266&b=n202611240107"
+        },
+        {
+          "datetime": "2026-11-21T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1ソフトバンクグループ、三井金属、イビデンなど",
+          "url": "https://kabutan.jp/stock/news?code=6266&b=n202611210159"
+        },
+        {
+          "datetime": "2026-11-20T09:53:02+09:00",
+          "category": "５％",
+          "title": "タツモについて、三井住友トラスト・アセットマネジメントは保有割合が減少したと報告 [変更報告書No.6]",
+          "url": "https://kabutan.jp/stock/news?code=6266&b=n202611200448"
+        },
+        {
+          "datetime": "2026-11-17T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1 OBARA、ワタミ、クレディセゾンなど",
+          "url": "https://kabutan.jp/stock/news?code=6266&b=n202611170209"
+        },
+        {
+          "datetime": "2026-11-16T14:35:00+09:00",
+          "category": "材料",
+          "title": "タツモは急反落、検収遅れ発生で１～９月期営業益は６９％減",
+          "url": "https://kabutan.jp/stock/news?code=6266&b=n202611160850"
+        },
+        {
+          "datetime": "2026-11-13T15:30:00+09:00",
+          "category": "開示",
+          "title": "Consolidated Financial Results for the Nine Months Ended September 30, 2026 (Under Japanese GAAP)",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261113578970/"
+        },
+        {
+          "datetime": "2026-11-13T15:30:00+09:00",
+          "category": "開示",
+          "title": "2026年12月期 第３四半期決算短信〔日本基準〕（連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261113578038/"
+        },
+        {
+          "datetime": "2026-11-13T15:30:00+09:00",
+          "category": "決算",
+          "title": "タツモ、1-9月期(3Q累計)経常が69％減益で着地・7-9月期も46％減益",
+          "url": "https://kabutan.jp/stock/news?code=6266&b=k202611130432"
+        },
+        {
+          "datetime": "2026-11-09T15:01:02+09:00",
+          "category": "５％",
+          "title": "タツモについて、野村証は保有割合が増加したと報告 [変更報告書No.1]",
+          "url": "https://kabutan.jp/stock/news?code=6266&b=n202611090923"
+        },
+        {
+          "datetime": "2026-10-22T10:19:00+09:00",
+          "category": "材料",
+          "title": "スクリンやコクサイエレなど半導体製造装置関連が軟調、決算発表の米ラムリサーチは時間外で急落",
+          "url": "https://kabutan.jp/stock/news?code=6266&b=n202610220449"
+        }
+      ],
+      "factor": "同じ機械セクターの同業NITTOKU(6145)が人型ロボット向け生産設備の受注拡大を材料に大幅続伸しており、物色の矛先が波及した連れ高とみられる。[同業NITTOKUの受注拡大](https://s.kabutan.jp/news/n202612150791/)",
+      "factor_kind": "テーマ",
+      "rank": 21,
+      "sector_cluster": {
+        "sec33": "3600",
+        "name": "機械",
+        "size": 4,
+        "peers": [
+          {
+            "code": "6324",
+            "name": "ハーモニック・ドライブ・システムズ",
+            "rank": 8,
+            "pct": 14.85,
+            "turnover_m": 19578.0,
+            "has_disclosure": false
+          },
+          {
+            "code": "6268",
+            "name": "ナブテスコ",
+            "rank": 23,
+            "pct": 6.25,
+            "turnover_m": 8358.5,
+            "has_disclosure": true
+          },
+          {
+            "code": "6145",
+            "name": "NITTOKU",
+            "rank": 25,
+            "pct": 6.19,
+            "turnover_m": 2639.4,
+            "has_disclosure": false
+          }
+        ],
+        "leader_code": "6268",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "3810",
+      "name": "サイバーステップホールディングス",
+      "market": "スタンダード",
+      "sec17": "10",
+      "sec17_name": "情報通信・サービスその他",
+      "sec33": "5250",
+      "sec33_name": "情報･通信業",
+      "scale_cat": "-",
+      "mcap_oku": 111,
+      "mcap_oku_exact": 110.58,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 6.3,
+      "pct5": 3.85,
+      "close": 135.0,
+      "adj_close": 135.0,
+      "prev_adj_close": 127.0,
+      "turnover_yen": 146636000,
+      "turnover_m": 146.6,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-09T17:00:00+09:00",
+          "category": "開示",
+          "title": "主要株主である筆頭株主及び主要株主の異動に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261209/140120261209593937/"
+        },
+        {
+          "datetime": "2026-12-01T16:36:00+09:00",
+          "category": "開示",
+          "title": "コーポレート・ガバナンスに関する報告書 2026/12/01",
+          "url": "https://kabutan.jp/disclosures/pdf/20261201/140120261201590165/"
+        },
+        {
+          "datetime": "2026-12-01T15:30:00+09:00",
+          "category": "開示",
+          "title": "独立役員届出書",
+          "url": "https://kabutan.jp/disclosures/pdf/20261201/140120261201589877/"
+        },
+        {
+          "datetime": "2026-11-26T15:30:00+09:00",
+          "category": "開示",
+          "title": "外部有識者事実検証チームの設置に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261126/140120261126586918/"
+        },
+        {
+          "datetime": "2026-11-26T11:30:00+09:00",
+          "category": "開示",
+          "title": "業務委託企業への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261126/140120261126586608/"
+        },
+        {
+          "datetime": "2026-11-24T14:57:00+09:00",
+          "category": "材料",
+          "title": "ＣＳＨＤが３日ぶり反発、新作ノベルゲーム「ラビットフット学園」２タイトルを同時発表",
+          "url": "https://kabutan.jp/stock/news?code=3810&b=n202611240875"
+        },
+        {
+          "datetime": "2026-11-13T11:30:00+09:00",
+          "category": "開示",
+          "title": "法定事前開示書類（会社分割）（株式会社リバイバル）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261110571968/"
+        },
+        {
+          "datetime": "2026-11-09T15:30:00+09:00",
+          "category": "開示",
+          "title": "連結子会社によるライフウエルネス領域における実証事業の開始、並びにそれに伴う支出の発生に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261109/140120261109569173/"
+        },
+        {
+          "datetime": "2026-10-30T15:30:00+09:00",
+          "category": "開示",
+          "title": "会社分割（簡易吸収分割）による連結子会社への事業承継に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261030/140120261030560968/"
+        },
+        {
+          "datetime": "2026-10-15T15:30:00+09:00",
+          "category": "決算",
+          "title": "ＣＳＨＤ、6-8月期(1Q)経常は赤字拡大で着地",
+          "url": "https://kabutan.jp/stock/news?code=3810&b=k202610150071"
+        },
+        {
+          "datetime": "2026-10-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "営業外収益、営業外費用及び特別損失の計上に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261015/140120261015551365/"
+        },
+        {
+          "datetime": "2026-10-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年５月期  第１四半期決算短信〔日本基準〕（連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261015/140120261015551362/"
+        }
+      ],
+      "factor": "11/24発表の新作ノベルゲーム「ラビットフット学園」2作品(2027年春発売予定)が引き続き材料視されているほか、値動きが軽い小型株特有の短期資金の物色も一因とみられる。",
+      "factor_kind": "テーマ",
+      "rank": 22,
+      "sector_cluster": {
+        "sec33": "5250",
+        "name": "情報･通信業",
+        "size": 8,
+        "peers": [
+          {
+            "code": "4847",
+            "name": "インテリジェント ウェイブ",
+            "rank": 1,
+            "pct": 23.11,
+            "turnover_m": 18.5,
+            "has_disclosure": true
+          },
+          {
+            "code": "3624",
+            "name": "アクセルマーク",
+            "rank": 3,
+            "pct": 20.59,
+            "turnover_m": 1974.3,
+            "has_disclosure": false
+          },
+          {
+            "code": "4398",
+            "name": "ブロードバンドセキュリティ",
+            "rank": 15,
+            "pct": 7.84,
+            "turnover_m": 398.2,
+            "has_disclosure": false
+          },
+          {
+            "code": "584A",
+            "name": "LiNKX",
+            "rank": 16,
+            "pct": 7.6,
+            "turnover_m": 140.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "9984",
+            "name": "ソフトバンクグループ",
+            "rank": 17,
+            "pct": 7.23,
+            "turnover_m": 497652.1,
+            "has_disclosure": false
+          },
+          {
+            "code": "5572",
+            "name": "Ridge−i",
+            "rank": 26,
+            "pct": 6.07,
+            "turnover_m": 450.5,
+            "has_disclosure": false
+          },
+          {
+            "code": "4376",
+            "name": "くふうカンパニーホールディングス",
+            "rank": 28,
+            "pct": 5.39,
+            "turnover_m": 13.8,
+            "has_disclosure": true
+          }
+        ],
+        "leader_code": "4847",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "6268",
+      "name": "ナブテスコ",
+      "market": "プライム",
+      "sec17": "8",
+      "sec17_name": "機械",
+      "sec33": "3600",
+      "sec33_name": "機械",
+      "scale_cat": "TOPIX Mid400",
+      "mcap_oku": 4567,
+      "mcap_oku_exact": 4567.37,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 6.25,
+      "pct5": 7.13,
+      "close": 3980.0,
+      "adj_close": 3980.0,
+      "prev_adj_close": 3746.0,
+      "turnover_yen": 8358483800,
+      "turnover_m": 8358.5,
+      "disclosures": [
+        {
+          "time": "16:00",
+          "code": "6268",
+          "name": "ナブテスコ",
+          "title": "自己株式の消却完了に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215597026.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        }
+      ],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-15T16:00:00+09:00",
+          "category": "開示",
+          "title": "Notice Regarding the Completion of the Cancellation of Treasury Shares",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215597028/"
+        },
+        {
+          "datetime": "2026-12-15T16:00:00+09:00",
+          "category": "開示",
+          "title": "自己株式の消却完了に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215597026/"
+        },
+        {
+          "datetime": "2026-12-07T15:40:03+09:00",
+          "category": "５％",
+          "title": "ナブテスコについて、米ゴールドマン・サックスは保有割合が5％を超えたと報告 [大量保有報告書]",
+          "url": "https://kabutan.jp/stock/news?code=6268&b=n202612070982"
+        },
+        {
+          "datetime": "2026-12-04T09:05:02+09:00",
+          "category": "５％",
+          "title": "ナブテスコについて、イーストスプリング・インベストメンツは保有割合が5％を超えたと報告 [大量保有報告書]",
+          "url": "https://kabutan.jp/stock/news?code=6268&b=n202612040272"
+        },
+        {
+          "datetime": "2026-12-04T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1レゾナック、ブイ・テクノロジー、三井金属など",
+          "url": "https://kabutan.jp/stock/news?code=6268&b=n202612040117"
+        },
+        {
+          "datetime": "2026-12-02T17:00:01+09:00",
+          "category": "特集",
+          "title": "レーティング日報【最上位を継続】　(12月2日)",
+          "url": "https://kabutan.jp/stock/news?code=6268&b=n202612021064"
+        },
+        {
+          "datetime": "2026-11-30T17:00:02+09:00",
+          "category": "特集",
+          "title": "レーティング日報【最上位を継続】　(11月30日)",
+          "url": "https://kabutan.jp/stock/news?code=6268&b=n202611300971"
+        },
+        {
+          "datetime": "2026-11-30T16:00:00+09:00",
+          "category": "開示",
+          "title": "Notice regarding the Resignation of an Audit & Supervisory Board Member",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588880/"
+        },
+        {
+          "datetime": "2026-11-30T16:00:00+09:00",
+          "category": "開示",
+          "title": "Notice of Reorganization of Headquarters",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588877/"
+        },
+        {
+          "datetime": "2026-11-30T16:00:00+09:00",
+          "category": "開示",
+          "title": "Announcement of Changes in Representative Directors and Board of Directors and Audit & Supervisory Board Members",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588876/"
+        },
+        {
+          "datetime": "2026-11-30T16:00:00+09:00",
+          "category": "開示",
+          "title": "New Management Structure and Changes in Officers",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588872/"
+        },
+        {
+          "datetime": "2026-11-30T16:00:00+09:00",
+          "category": "開示",
+          "title": "監査役の辞任に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588869/"
+        }
+      ],
+      "factor": "保有自己株式の消却完了を12/15取引終了後に開示。発行済み株式数の減少でEPS押し上げが意識され、自社株買い施策の進捗を好感した買いが優勢になったとみられる。",
+      "factor_kind": "開示",
+      "rank": 23,
+      "sector_cluster": {
+        "sec33": "3600",
+        "name": "機械",
+        "size": 4,
+        "peers": [
+          {
+            "code": "6324",
+            "name": "ハーモニック・ドライブ・システムズ",
+            "rank": 8,
+            "pct": 14.85,
+            "turnover_m": 19578.0,
+            "has_disclosure": false
+          },
+          {
+            "code": "6266",
+            "name": "タツモ",
+            "rank": 21,
+            "pct": 6.4,
+            "turnover_m": 920.5,
+            "has_disclosure": false
+          },
+          {
+            "code": "6145",
+            "name": "NITTOKU",
+            "rank": 25,
+            "pct": 6.19,
+            "turnover_m": 2639.4,
+            "has_disclosure": false
+          }
+        ],
+        "leader_code": "6268",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "446A",
+      "name": "ノースサンド",
+      "market": "プライム",
+      "sec17": "10",
+      "sec17_name": "情報通信・サービスその他",
+      "sec33": "9050",
+      "sec33_name": "サービス業",
+      "scale_cat": "-",
+      "mcap_oku": 2246,
+      "mcap_oku_exact": 2245.95,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 6.2,
+      "pct5": 9.19,
+      "close": 3255.0,
+      "adj_close": 3255.0,
+      "prev_adj_close": 3065.0,
+      "turnover_yen": 4238188000,
+      "turnover_m": 4238.2,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1 イメージマジック、HENNGE、シュッピンなど",
+          "url": "https://kabutan.jp/stock/news?code=446A&b=n202612160131"
+        },
+        {
+          "datetime": "2026-12-15T17:00:34+09:00",
+          "category": "特集",
+          "title": "レーティング日報【最上位を継続＋目標株価を増額】　(12月15日)",
+          "url": "https://kabutan.jp/stock/news?code=446A&b=n202612151033"
+        },
+        {
+          "datetime": "2026-12-14T11:31:00+09:00",
+          "category": "材料",
+          "title": "ノースサンドが新高値、コンサルタント数増加と高稼働率で第３四半期は６８％営業増益",
+          "url": "https://kabutan.jp/stock/news?code=446A&b=n202612140414"
+        },
+        {
+          "datetime": "2026-12-13T09:15:00+09:00",
+          "category": "市況",
+          "title": "【杉村富生の短期相場観測】 ─アクティビスト、自社株買いが市場を救う！",
+          "url": "https://kabutan.jp/stock/news?code=446A&b=n202612130022"
+        },
+        {
+          "datetime": "2026-12-12T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2スバル興業、カンロ、タイミーなど",
+          "url": "https://kabutan.jp/stock/news?code=446A&b=n202612120092"
+        },
+        {
+          "datetime": "2026-12-12T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2スバル興業、カンロ、タイミーなど",
+          "url": "https://kabutan.jp/stock/news?code=446A&b=n202612120091"
+        },
+        {
+          "datetime": "2026-12-11T17:05:41+09:00",
+          "category": "注目",
+          "title": "★本日の【サプライズ決算】速報 (12月11日)",
+          "url": "https://kabutan.jp/stock/news?code=446A&b=n202612111161"
+        },
+        {
+          "datetime": "2026-12-11T15:30:00+09:00",
+          "category": "決算",
+          "title": "ノースサンド、2-10月期(3Q累計)経常が70％増益で着地・8-10月期も71％増益",
+          "url": "https://kabutan.jp/stock/news?code=446A&b=k202612110046"
+        },
+        {
+          "datetime": "2026-12-11T15:30:00+09:00",
+          "category": "開示",
+          "title": "FY2027/1 Q3 Financial Results Presentation Material",
+          "url": "https://kabutan.jp/disclosures/pdf/20261211/140120261211595366/"
+        },
+        {
+          "datetime": "2026-12-11T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年１月期第３四半期決算説明会資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20261211/140120261211595363/"
+        },
+        {
+          "datetime": "2026-12-11T15:30:00+09:00",
+          "category": "開示",
+          "title": "Non-consolidated Financial Results for the Third Quarter of the Fiscal Year Ending January 31, 2027 (Under Japanese GAAP)",
+          "url": "https://kabutan.jp/disclosures/pdf/20261211/140120261211595360/"
+        },
+        {
+          "datetime": "2026-12-11T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年１月期 第３四半期決算短信〔日本基準〕(非連結)",
+          "url": "https://kabutan.jp/disclosures/pdf/20261211/140120261211595349/"
+        }
+      ],
+      "factor": "大和証券が12/15付で投資判断「1」を継続しつつ目標株価を3200円→3400円に引き上げたことが好感され上昇。背景には12/11発表の27年1月期第3四半期累計(2-10月)営業利益68%増・最高益更新がある。[レーティング日報](https://s.kabutan.jp/news/n202612151033/)",
+      "factor_kind": "報道",
+      "rank": 24,
+      "sector_cluster": {
+        "sec33": "9050",
+        "name": "サービス業",
+        "size": 4,
+        "peers": [
+          {
+            "code": "9163",
+            "name": "ナレルグループ",
+            "rank": 4,
+            "pct": 20.04,
+            "turnover_m": 48.6,
+            "has_disclosure": true
+          },
+          {
+            "code": "2175",
+            "name": "エス・エム・エス",
+            "rank": 5,
+            "pct": 17.74,
+            "turnover_m": 1123.5,
+            "has_disclosure": false
+          },
+          {
+            "code": "212A",
+            "name": "フィットイージー",
+            "rank": 6,
+            "pct": 16.85,
+            "turnover_m": 4449.1,
+            "has_disclosure": true
+          }
+        ],
+        "leader_code": "212A",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "6145",
+      "name": "NITTOKU",
+      "market": "スタンダード",
+      "sec17": "8",
+      "sec17_name": "機械",
+      "sec33": "3600",
+      "sec33_name": "機械",
+      "scale_cat": "-",
+      "mcap_oku": 898,
+      "mcap_oku_exact": 897.92,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 6.19,
+      "pct5": 31.68,
+      "close": 5320.0,
+      "adj_close": 5320.0,
+      "prev_adj_close": 5010.0,
+      "turnover_yen": 2639409500,
+      "turnover_m": 2639.4,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2 楽待、NITTOKU、レセプショニストなど",
+          "url": "https://kabutan.jp/stock/news?code=6145&b=n202612160135"
+        },
+        {
+          "datetime": "2026-12-15T16:01:26+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：アイモバイル、シュッピン 、MacbeePなど",
+          "url": "https://kabutan.jp/stock/news?code=6145&b=n202612150946"
+        },
+        {
+          "datetime": "2026-12-15T15:33:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１５日＞（大引け）＝サイバーセキ、モビルス、山王など",
+          "url": "https://kabutan.jp/stock/news?code=6145&b=n202612150866"
+        },
+        {
+          "datetime": "2026-12-15T14:06:19+09:00",
+          "category": "材料",
+          "title": "ＮＩＴＴＯＫＵ---大幅続伸、追加の大型受注の獲得を発表",
+          "url": "https://kabutan.jp/stock/news?code=6145&b=n202612150791"
+        },
+        {
+          "datetime": "2026-12-15T11:31:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１５日＞（前引け）＝ユビＡＩ、ＮＩＴＴＯＫ、楽待",
+          "url": "https://kabutan.jp/stock/news?code=6145&b=n202612150526"
+        },
+        {
+          "datetime": "2026-12-15T09:50:00+09:00",
+          "category": "材料",
+          "title": "ＮＩＴＴＯＫが大幅続伸、ヒューマノイドロボット向けモータ生産設備の追加大型受注を獲得",
+          "url": "https://kabutan.jp/stock/news?code=6145&b=n202612150362"
+        },
+        {
+          "datetime": "2026-12-15T09:30:00+09:00",
+          "category": "開示",
+          "title": "大型受注に関するお知らせ（開示事項の経過）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261211595498/"
+        },
+        {
+          "datetime": "2026-11-17T14:57:00+09:00",
+          "category": "材料",
+          "title": "ＮＩＴＴＯＫが大幅反発、米グランサムの株式保有割合上昇で思惑",
+          "url": "https://kabutan.jp/stock/news?code=6145&b=n202611170972"
+        },
+        {
+          "datetime": "2026-11-17T10:43:01+09:00",
+          "category": "５％",
+          "title": "ＮＩＴＴＯＫについて、グランサム、マヨ、ヴァン オッテルロー アンド カンパニー エルエルシーは保有割合が増加したと報告 [変更報告書No.3]",
+          "url": "https://kabutan.jp/stock/news?code=6145&b=n202611170585"
+        },
+        {
+          "datetime": "2026-11-14T08:50:00+09:00",
+          "category": "注目",
+          "title": "今週の【話題株ダイジェスト】 シンデンハイ、アイビー、フォスター (11月9日～13日)",
+          "url": "https://kabutan.jp/stock/news?code=6145&b=n202611140237"
+        },
+        {
+          "datetime": "2026-11-14T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2森組、児玉化学、アイビーなど",
+          "url": "https://kabutan.jp/stock/news?code=6145&b=n202611140193"
+        },
+        {
+          "datetime": "2026-11-13T15:31:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１３日＞（大引け）＝トリドール、ＳＳＳＫＨＤ、ダイナマップなど",
+          "url": "https://kabutan.jp/stock/news?code=6145&b=n202611131109"
+        }
+      ],
+      "factor": "12/15日中に発表した人型ロボット向けモータ生産設備の追加受注(約55億円、累計約239億円、11/12公表の大型受注に続くもの)を好感した買いが16日も続き、大幅続伸とみられる。[追加受注を好感](https://s.kabutan.jp/news/n202612150791/)",
+      "factor_kind": "テーマ",
+      "rank": 25,
+      "sector_cluster": {
+        "sec33": "3600",
+        "name": "機械",
+        "size": 4,
+        "peers": [
+          {
+            "code": "6324",
+            "name": "ハーモニック・ドライブ・システムズ",
+            "rank": 8,
+            "pct": 14.85,
+            "turnover_m": 19578.0,
+            "has_disclosure": false
+          },
+          {
+            "code": "6266",
+            "name": "タツモ",
+            "rank": 21,
+            "pct": 6.4,
+            "turnover_m": 920.5,
+            "has_disclosure": false
+          },
+          {
+            "code": "6268",
+            "name": "ナブテスコ",
+            "rank": 23,
+            "pct": 6.25,
+            "turnover_m": 8358.5,
+            "has_disclosure": true
+          }
+        ],
+        "leader_code": "6268",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "5572",
+      "name": "Ridge−i",
+      "market": "グロース",
+      "sec17": "10",
+      "sec17_name": "情報通信・サービスその他",
+      "sec33": "5250",
+      "sec33_name": "情報･通信業",
+      "scale_cat": "-",
+      "mcap_oku": 146,
+      "mcap_oku_exact": 146.06,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 6.07,
+      "pct5": 33.05,
+      "close": 3410.0,
+      "adj_close": 3410.0,
+      "prev_adj_close": 3215.0,
+      "turnover_yen": 450491500,
+      "turnover_m": 450.5,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2 楽待、NITTOKU、レセプショニストなど",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612160135"
+        },
+        {
+          "datetime": "2026-12-15T14:17:00+09:00",
+          "category": "材料",
+          "title": "＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」４位にリッジアイ",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612150796"
+        },
+        {
+          "datetime": "2026-12-14T15:44:11+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:カルナバイオが急騰、リッジアイがストップ高",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140820"
+        },
+        {
+          "datetime": "2026-12-14T15:40:04+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 6 銘柄　　S安＝ 1 銘柄　(12月14日)",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140805"
+        },
+        {
+          "datetime": "2026-12-14T15:32:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１４日＞（大引け）＝ＪＣＲファ、東名、巴工業など",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140780"
+        },
+        {
+          "datetime": "2026-12-14T14:19:00+09:00",
+          "category": "材料",
+          "title": "＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」１位にリッジアイ",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140698"
+        },
+        {
+          "datetime": "2026-12-14T13:56:02+09:00",
+          "category": "材料",
+          "title": "リッジアイ---ストップ高買い気配、生成AI需要拡大で中間・通期業績予想を上方修正",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140637"
+        },
+        {
+          "datetime": "2026-12-14T11:32:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１４日＞（前引け）＝カルナバイオ、リッジアイ、シルバライフ",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140416"
+        },
+        {
+          "datetime": "2026-12-14T09:13:00+09:00",
+          "category": "材料",
+          "title": "リッジアイがカイ気配スタート、案件大型化などで２７年７月期業績予想を上方修正",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140199"
+        },
+        {
+          "datetime": "2026-12-14T08:31:43+09:00",
+          "category": "材料",
+          "title": "リッジアイ、スクエニＨＤ◆今日のフィスコ注目銘柄◆",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140061"
+        },
+        {
+          "datetime": "2026-12-11T19:09:07+09:00",
+          "category": "注目",
+          "title": "★本日の【イチオシ決算】 リッジアイ、シルバライフ、スペース (12月11日)",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612111268"
+        },
+        {
+          "datetime": "2026-12-11T17:05:41+09:00",
+          "category": "注目",
+          "title": "★本日の【サプライズ決算】速報 (12月11日)",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612111161"
+        }
+      ],
+      "factor": "12/11引け後開示の27年7月期業績予想上方修正(生成AI需要拡大を背景に売上高35億円、営業利益8.3億円)を起点に14日ストップ高。15日終値3215円(+145円)も同修正を引き続き好感。16日の上昇も同じ継続テーマの流れとみられる。[続伸を確認](https://s.kabutan.jp/news/n202612160135/)",
+      "factor_kind": "テーマ",
+      "rank": 26,
+      "sector_cluster": {
+        "sec33": "5250",
+        "name": "情報･通信業",
+        "size": 8,
+        "peers": [
+          {
+            "code": "4847",
+            "name": "インテリジェント ウェイブ",
+            "rank": 1,
+            "pct": 23.11,
+            "turnover_m": 18.5,
+            "has_disclosure": true
+          },
+          {
+            "code": "3624",
+            "name": "アクセルマーク",
+            "rank": 3,
+            "pct": 20.59,
+            "turnover_m": 1974.3,
+            "has_disclosure": false
+          },
+          {
+            "code": "4398",
+            "name": "ブロードバンドセキュリティ",
+            "rank": 15,
+            "pct": 7.84,
+            "turnover_m": 398.2,
+            "has_disclosure": false
+          },
+          {
+            "code": "584A",
+            "name": "LiNKX",
+            "rank": 16,
+            "pct": 7.6,
+            "turnover_m": 140.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "9984",
+            "name": "ソフトバンクグループ",
+            "rank": 17,
+            "pct": 7.23,
+            "turnover_m": 497652.1,
+            "has_disclosure": false
+          },
+          {
+            "code": "3810",
+            "name": "サイバーステップホールディングス",
+            "rank": 22,
+            "pct": 6.3,
+            "turnover_m": 146.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "4376",
+            "name": "くふうカンパニーホールディングス",
+            "rank": 28,
+            "pct": 5.39,
+            "turnover_m": 13.8,
+            "has_disclosure": true
+          }
+        ],
+        "leader_code": "4847",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "6479",
+      "name": "ミネベアミツミ",
+      "market": "プライム",
+      "sec17": "9",
+      "sec17_name": "電機・精密",
+      "sec33": "3650",
+      "sec33_name": "電気機器",
+      "scale_cat": "TOPIX Mid400",
+      "mcap_oku": 12915,
+      "mcap_oku_exact": 12915.3,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 5.41,
+      "pct5": 11.8,
+      "close": 3216.0,
+      "adj_close": 3216.0,
+      "prev_adj_close": 3051.0,
+      "turnover_yen": 21591001300,
+      "turnover_m": 21591.0,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-15T12:06:00+09:00",
+          "category": "特集",
+          "title": "サンワテクノス Research Memo（6）：“やりたいこと”を“できる”に変えるものづくりのベストパートナー（2）",
+          "url": "https://kabutan.jp/stock/news?code=6479&b=n202612150586"
+        },
+        {
+          "datetime": "2026-12-09T13:10:00+09:00",
+          "category": "材料",
+          "title": "ミネベア堅調、カンボジアに小径ボールベアリング生産などの新棟建設へ",
+          "url": "https://kabutan.jp/stock/news?code=6479&b=n202612090655"
+        },
+        {
+          "datetime": "2026-12-08T15:30:00+09:00",
+          "category": "開示",
+          "title": "MinebeaMitsumi to Construct New Building at Pursat Plant in Cambodia",
+          "url": "https://kabutan.jp/disclosures/pdf/20261208/140120261208593209/"
+        },
+        {
+          "datetime": "2026-12-08T15:30:00+09:00",
+          "category": "開示",
+          "title": "ミネベアミツミ、カンボジア・プルサット工場新棟建設決定のお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261208/140120261208593204/"
+        },
+        {
+          "datetime": "2026-12-01T17:00:00+09:00",
+          "category": "開示",
+          "title": "[Summary]Notice Concerning Determination of Selling Price and Other Matters",
+          "url": "https://kabutan.jp/disclosures/pdf/20261201/140120261201589894/"
+        },
+        {
+          "datetime": "2026-12-01T17:00:00+09:00",
+          "category": "開示",
+          "title": "売出価格等の決定に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261201/140120261201589864/"
+        },
+        {
+          "datetime": "2026-11-24T15:52:33+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：イビデン、ミタチ、平田機工など",
+          "url": "https://kabutan.jp/stock/news?code=6479&b=n202611240984"
+        },
+        {
+          "datetime": "2026-11-24T14:55:15+09:00",
+          "category": "材料",
+          "title": "ミネベアミツミ---大幅反発、株式売出発表もAI・半導体関連株上昇の流れに乗る",
+          "url": "https://kabutan.jp/stock/news?code=6479&b=n202611240870"
+        },
+        {
+          "datetime": "2026-11-20T15:57:00+09:00",
+          "category": "材料",
+          "title": "ミネベア、既存株主による１８０９万２１００株の売り出しなど発表",
+          "url": "https://kabutan.jp/stock/news?code=6479&b=n202611201220"
+        },
+        {
+          "datetime": "2026-11-20T15:30:00+09:00",
+          "category": "開示",
+          "title": "[Summary]Notice Concerning Secondary Offering of Shares",
+          "url": "https://kabutan.jp/disclosures/pdf/20261120/140120261118582901/"
+        },
+        {
+          "datetime": "2026-11-20T15:30:00+09:00",
+          "category": "開示",
+          "title": "株式の売出しに関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261120/140120261118582733/"
+        },
+        {
+          "datetime": "2026-11-15T09:15:00+09:00",
+          "category": "市況",
+          "title": "【杉村富生の短期相場観測】 ─基本は「突っ込み買いの吹き値売り！」",
+          "url": "https://kabutan.jp/stock/news?code=6479&b=n202611150040"
+        }
+      ],
+      "factor": "11月24日の株式売出発表時もAI・半導体関連株高の流れに乗って反発した経緯があり[株探](https://s.kabutan.jp/news/n202611240870/)、12/16も米中協力合意を受け東京エレクトロンなど半導体関連株が軒並み急伸した流れに連れ高となったとみられる。",
+      "factor_kind": "テーマ",
+      "rank": 27,
+      "sector_cluster": {
+        "sec33": "3650",
+        "name": "電気機器",
+        "size": 3,
+        "peers": [
+          {
+            "code": "6753",
+            "name": "シャープ",
+            "rank": 14,
+            "pct": 7.91,
+            "turnover_m": 3476.9,
+            "has_disclosure": true
+          },
+          {
+            "code": "6525",
+            "name": "KOKUSAI ELECTRIC",
+            "rank": 29,
+            "pct": 5.25,
+            "turnover_m": 59580.6,
+            "has_disclosure": false
+          }
+        ],
+        "leader_code": "6753",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "4376",
+      "name": "くふうカンパニーホールディングス",
+      "market": "グロース",
+      "sec17": "10",
+      "sec17_name": "情報通信・サービスその他",
+      "sec33": "5250",
+      "sec33_name": "情報･通信業",
+      "scale_cat": "-",
+      "mcap_oku": 106,
+      "mcap_oku_exact": 106.16,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 5.39,
+      "pct5": 18.12,
+      "close": 176.0,
+      "adj_close": 176.0,
+      "prev_adj_close": 167.0,
+      "turnover_yen": 13809400,
+      "turnover_m": 13.8,
+      "disclosures": [
+        {
+          "time": "16:00",
+          "code": "4376",
+          "name": "Ｇ－くふうカンパニー",
+          "title": "募集新株予約権（有償ストック・オプション）の発行内容確定に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596454.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        }
+      ],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-15T16:00:00+09:00",
+          "category": "開示",
+          "title": "募集新株予約権（有償ストック・オプション）の発行内容確定に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214596454/"
+        },
+        {
+          "datetime": "2026-12-08T10:00:00+09:00",
+          "category": "開示",
+          "title": "独立役員届出書",
+          "url": "https://kabutan.jp/disclosures/pdf/20261208/140120261204592139/"
+        },
+        {
+          "datetime": "2026-12-04T15:30:00+09:00",
+          "category": "開示",
+          "title": "「個人投資家向けオンライン会社説明会」アーカイブ配信開始のお知らせ(SBI証券運営)",
+          "url": "https://kabutan.jp/disclosures/pdf/20261204/140120261204591799/"
+        },
+        {
+          "datetime": "2026-11-30T08:00:00+09:00",
+          "category": "開示",
+          "title": "2026年定時株主総会招集通知　その他の電子提供措置事項（交付書面非記載事項）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261127587442/"
+        },
+        {
+          "datetime": "2026-11-30T08:00:00+09:00",
+          "category": "開示",
+          "title": "2026年定時株主総会招集通知及び株主総会資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261127587424/"
+        },
+        {
+          "datetime": "2026-11-27T16:00:00+09:00",
+          "category": "開示",
+          "title": "12/3(木)「個人投資家向けオンライン会社説明会」開催のお知らせ(SBI証券運営)",
+          "url": "https://kabutan.jp/disclosures/pdf/20261127/140120261126587177/"
+        },
+        {
+          "datetime": "2026-11-25T11:30:00+09:00",
+          "category": "開示",
+          "title": "2026年９月期 決算説明会の動画・書き起こし記事掲載のお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261125/140120261124585219/"
+        },
+        {
+          "datetime": "2026-11-24T17:00:00+09:00",
+          "category": "開示",
+          "title": "連結子会社の旧取締役に対する損害賠償請求訴訟（上告審）の決定に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261124/140120261124585046/"
+        },
+        {
+          "datetime": "2026-11-20T14:30:00+09:00",
+          "category": "開示",
+          "title": "(Correction) Notice of Partial Correction to \"Consolidated Financial Results for the Fiscal Year Ended September 30, 2026 (Under Japanese GAAP)\"",
+          "url": "https://kabutan.jp/disclosures/pdf/20261120/140120261120584219/"
+        },
+        {
+          "datetime": "2026-11-20T14:30:00+09:00",
+          "category": "開示",
+          "title": "（訂正）「2026年９月期 決算短信〔日本基準〕（連結）」の一部訂正について",
+          "url": "https://kabutan.jp/disclosures/pdf/20261120/140120261120584117/"
+        },
+        {
+          "datetime": "2026-11-18T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2スプリックス、ポート、Appier　Groupなど",
+          "url": "https://kabutan.jp/stock/news?code=4376&b=n202611180136"
+        },
+        {
+          "datetime": "2026-11-17T15:40:26+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:JIG－SAWが大幅反発、イオレがストップ高",
+          "url": "https://kabutan.jp/stock/news?code=4376&b=n202611171050"
+        }
+      ],
+      "factor": "12/15開示の有償ストック・オプション発行内容確定を手掛かりに値を上げたとみられる。売買代金は薄く、需給の偏りで値動きが大きくなりやすい地合いだったとみられる。",
+      "factor_kind": "テーマ",
+      "rank": 28,
+      "sector_cluster": {
+        "sec33": "5250",
+        "name": "情報･通信業",
+        "size": 8,
+        "peers": [
+          {
+            "code": "4847",
+            "name": "インテリジェント ウェイブ",
+            "rank": 1,
+            "pct": 23.11,
+            "turnover_m": 18.5,
+            "has_disclosure": true
+          },
+          {
+            "code": "3624",
+            "name": "アクセルマーク",
+            "rank": 3,
+            "pct": 20.59,
+            "turnover_m": 1974.3,
+            "has_disclosure": false
+          },
+          {
+            "code": "4398",
+            "name": "ブロードバンドセキュリティ",
+            "rank": 15,
+            "pct": 7.84,
+            "turnover_m": 398.2,
+            "has_disclosure": false
+          },
+          {
+            "code": "584A",
+            "name": "LiNKX",
+            "rank": 16,
+            "pct": 7.6,
+            "turnover_m": 140.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "9984",
+            "name": "ソフトバンクグループ",
+            "rank": 17,
+            "pct": 7.23,
+            "turnover_m": 497652.1,
+            "has_disclosure": false
+          },
+          {
+            "code": "3810",
+            "name": "サイバーステップホールディングス",
+            "rank": 22,
+            "pct": 6.3,
+            "turnover_m": 146.6,
+            "has_disclosure": false
+          },
+          {
+            "code": "5572",
+            "name": "Ridge−i",
+            "rank": 26,
+            "pct": 6.07,
+            "turnover_m": 450.5,
+            "has_disclosure": false
+          }
+        ],
+        "leader_code": "4847",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "6525",
+      "name": "KOKUSAI ELECTRIC",
+      "market": "プライム",
+      "sec17": "9",
+      "sec17_name": "電機・精密",
+      "sec33": "3650",
+      "sec33_name": "電気機器",
+      "scale_cat": "TOPIX Mid400",
+      "mcap_oku": 11707,
+      "mcap_oku_exact": 11706.53,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 5.25,
+      "pct5": -1.1,
+      "close": 5016.0,
+      "adj_close": 5016.0,
+      "prev_adj_close": 4766.0,
+      "turnover_yen": 59580649900,
+      "turnover_m": 59580.6,
+      "disclosures": [],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T14:24:00+09:00",
+          "category": "材料",
+          "title": "コクサイエレや東エレクなど半導体関連が後場一段高、米中が半導体分野で協力と伝わる",
+          "url": "https://kabutan.jp/stock/news?code=6525&b=n202612160806"
+        },
+        {
+          "datetime": "2026-12-13T19:30:00+09:00",
+          "category": "特集",
+          "title": "利益成長“青天井”銘柄リスト【総集編】第1弾 36社選出 ＜成長株特集＞",
+          "url": "https://kabutan.jp/stock/news?code=6525&b=n202612130062"
+        },
+        {
+          "datetime": "2026-12-12T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2スバル興業、カンロ、タイミーなど",
+          "url": "https://kabutan.jp/stock/news?code=6525&b=n202612120092"
+        },
+        {
+          "datetime": "2026-12-12T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2スバル興業、カンロ、タイミーなど",
+          "url": "https://kabutan.jp/stock/news?code=6525&b=n202612120091"
+        },
+        {
+          "datetime": "2026-12-11T17:00:32+09:00",
+          "category": "特集",
+          "title": "レーティング日報【最上位を継続】　(12月11日)",
+          "url": "https://kabutan.jp/stock/news?code=6525&b=n202612111144"
+        },
+        {
+          "datetime": "2026-12-10T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1 KOKUSAI　ELECTRIC、東京エレクトロン、ペプチドリームなど",
+          "url": "https://kabutan.jp/stock/news?code=6525&b=n202612100141"
+        },
+        {
+          "datetime": "2026-12-09T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1 KOKUSAI　ELECTRIC、ミライアル、ディスコなど",
+          "url": "https://kabutan.jp/stock/news?code=6525&b=n202612090116"
+        },
+        {
+          "datetime": "2026-12-08T13:13:00+09:00",
+          "category": "材料",
+          "title": "東エレクなど半導体関連株の切り返し相次ぐ、米エヌビディア「９日に四半期報告書完成の見込み」と伝わる",
+          "url": "https://kabutan.jp/stock/news?code=6525&b=n202612080676"
+        },
+        {
+          "datetime": "2026-12-04T17:00:32+09:00",
+          "category": "特集",
+          "title": "レーティング日報【最上位を継続】　(12月4日)",
+          "url": "https://kabutan.jp/stock/news?code=6525&b=n202612041258"
+        },
+        {
+          "datetime": "2026-12-04T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1レゾナック、ブイ・テクノロジー、三井金属など",
+          "url": "https://kabutan.jp/stock/news?code=6525&b=n202612040117"
+        },
+        {
+          "datetime": "2026-12-02T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1ビケンテクノ、データHR、小林製薬など",
+          "url": "https://kabutan.jp/stock/news?code=6525&b=n202612020116"
+        },
+        {
+          "datetime": "2026-11-27T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1メディアドゥ、メイコー、キオクシアHDなど",
+          "url": "https://kabutan.jp/stock/news?code=6525&b=n202611270029"
+        }
+      ],
+      "factor": "12/16後場、新華社通信が米中首脳会談を受け半導体分野で協力することで合意したと報じたことが買い戻しを誘い、東京エレクトロンなど同業の半導体関連株とともに急伸した。[株探](https://s.kabutan.jp/news/n202612160806/)",
+      "factor_kind": "報道",
+      "rank": 29,
+      "sector_cluster": {
+        "sec33": "3650",
+        "name": "電気機器",
+        "size": 3,
+        "peers": [
+          {
+            "code": "6753",
+            "name": "シャープ",
+            "rank": 14,
+            "pct": 7.91,
+            "turnover_m": 3476.9,
+            "has_disclosure": true
+          },
+          {
+            "code": "6479",
+            "name": "ミネベアミツミ",
+            "rank": 27,
+            "pct": 5.41,
+            "turnover_m": 21591.0,
+            "has_disclosure": false
+          }
+        ],
+        "leader_code": "6753",
+        "leader_basis": "disclosure"
+      }
+    },
+    {
+      "code": "4592",
+      "name": "サンバイオ",
+      "market": "グロース",
+      "sec17": "5",
+      "sec17_name": "医薬品",
+      "sec33": "3250",
+      "sec33_name": "医薬品",
+      "scale_cat": "-",
+      "mcap_oku": 651,
+      "mcap_oku_exact": 651.01,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "pct": 5.04,
+      "pct5": 8.17,
+      "close": 834.0,
+      "adj_close": 834.0,
+      "prev_adj_close": 794.0,
+      "turnover_yen": 1278048100,
+      "turnover_m": 1278.0,
+      "disclosures": [
+        {
+          "time": "15:30",
+          "code": "4592",
+          "name": "Ｇ－サンバイオ",
+          "title": "2027年1月期 第3四半期決算短信〔日本基準〕（連結）",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596639.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "15:30",
+          "code": "4592",
+          "name": "Ｇ－サンバイオ",
+          "title": "2027年1月期連結業績予想の修正に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596686.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        },
+        {
+          "time": "15:30",
+          "code": "4592",
+          "name": "Ｇ－サンバイオ",
+          "title": "営業外収益および法人税等調整額の計上に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596789.pdf",
+          "origin": "prev",
+          "date": "2026-12-15"
+        }
+      ],
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T15:41:10+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:イトクロが大幅反発、ナレルグループがストップ高",
+          "url": "https://kabutan.jp/stock/news?code=4592&b=n202612160928"
+        },
+        {
+          "datetime": "2026-12-16T13:42:16+09:00",
+          "category": "材料",
+          "title": "サンバイオ---大幅高、27年1月期の営業損益予想を上方修正、製品製造関連費用の一部を資産計上",
+          "url": "https://kabutan.jp/stock/news?code=4592&b=n202612160763"
+        },
+        {
+          "datetime": "2026-12-16T12:33:00+09:00",
+          "category": "材料",
+          "title": "サンバイオが大幅高、２７年１月期損益予想を赤字幅縮小に上方修正",
+          "url": "https://kabutan.jp/stock/news?code=4592&b=n202612160621"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "決算",
+          "title": "サンバイオ、今期最終を赤字縮小に上方修正",
+          "url": "https://kabutan.jp/stock/news?code=4592&b=k202612150027"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "Notice Concerning Recording of Non-operating Income and Deferred Income Taxes",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215596829/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "Revision of Consolidated Earnings Forecast for the Fiscal Year Ending January 2027",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215596827/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "Consolidated Financial Results for the Nine Months Ended October 31, 2026 [Japanese GAAP]",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215596798/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "営業外収益および法人税等調整額の計上に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215596789/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年1月期連結業績予想の修正に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215596686/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年1月期 第3四半期決算短信〔日本基準〕（連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215596639/"
+        },
+        {
+          "datetime": "2026-12-14T19:24:21+09:00",
+          "category": "注目",
+          "title": "★本日の【イチオシ決算】 山王、グッドコムＡ、楽待 (12月14日)",
+          "url": "https://kabutan.jp/stock/news?code=4592&b=n202612141112"
+        },
+        {
+          "datetime": "2026-12-14T17:05:46+09:00",
+          "category": "注目",
+          "title": "★本日の【サプライズ決算】速報 (12月14日)",
+          "url": "https://kabutan.jp/stock/news?code=4592&b=n202612140996"
+        }
+      ],
+      "factor": "15日引け後に27年1月期の最終赤字予想を51.3億円から34.9億円に上方修正(前期は38.4億円の赤字)。製品製造関連費用の一部を仕掛品計上する会計処理の見直しと研究開発費の執行抑制、子会社向け外貨建て貸付金の税効果認識が赤字縮小要因。[株探](https://s.kabutan.jp/news/n202612160621/)",
+      "factor_kind": "開示",
+      "rank": 30
+    }
+  ],
+  "theme_clusters": [
+    {
+      "sec33": "5250",
+      "name": "情報･通信業",
+      "size": 8,
+      "members": [
+        "4847",
+        "3624",
+        "4398",
+        "584A",
+        "9984",
+        "3810",
+        "5572",
+        "4376"
+      ],
+      "leader_code": "4847",
+      "leader_basis": "disclosure"
+    },
+    {
+      "sec33": "9050",
+      "name": "サービス業",
+      "size": 4,
+      "members": [
+        "9163",
+        "2175",
+        "212A",
+        "446A"
+      ],
+      "leader_code": "212A",
+      "leader_basis": "disclosure"
+    },
+    {
+      "sec33": "3600",
+      "name": "機械",
+      "size": 4,
+      "members": [
+        "6324",
+        "6266",
+        "6268",
+        "6145"
+      ],
+      "leader_code": "6268",
+      "leader_basis": "disclosure"
+    },
+    {
+      "sec33": "3650",
+      "name": "電気機器",
+      "size": 3,
+      "members": [
+        "6753",
+        "6479",
+        "6525"
+      ],
+      "leader_code": "6753",
+      "leader_basis": "disclosure"
+    },
+    {
+      "sec33": "6050",
+      "name": "卸売業",
+      "size": 2,
+      "members": [
+        "3565",
+        "3388"
+      ],
+      "leader_code": "3565",
+      "leader_basis": "disclosure"
+    }
+  ],
+  "dropped_turnover": [
+    {
+      "code": "184A",
+      "name": "学びエイド",
+      "pct": 25.0,
+      "pct5": 16.28,
+      "turnover_m": 2.6
+    },
+    {
+      "code": "9973",
+      "name": "KOZOホールディングス",
+      "pct": 6.25,
+      "pct5": 0.0,
+      "turnover_m": 6.9
+    },
+    {
+      "code": "3667",
+      "name": "enish",
+      "pct": 6.25,
+      "pct5": 6.25,
+      "turnover_m": 1.9
+    },
+    {
+      "code": "6573",
+      "name": "CRAVIA",
+      "pct": 5.88,
+      "pct5": -5.26,
+      "turnover_m": 4.7
+    },
+    {
+      "code": "298A",
+      "name": "GVA TECH",
+      "pct": 5.62,
+      "pct5": -8.36,
+      "turnover_m": 2.4
+    }
+  ],
+  "dropped_mcap": [
+    {
+      "code": "6721",
+      "name": "ウインテスト",
+      "pct": 43.69,
+      "pct5": 39.62,
+      "turnover_m": 3222.7,
+      "mcap_oku": 90,
+      "mcap_oku_exact": 89.75,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "7776",
+      "name": "セルシード",
+      "pct": 31.65,
+      "pct5": 34.19,
+      "turnover_m": 3645.4,
+      "mcap_oku": 82,
+      "mcap_oku_exact": 82.48,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "2667",
+      "name": "イメージ ワン",
+      "pct": 30.26,
+      "pct5": 33.78,
+      "turnover_m": 949.2,
+      "mcap_oku": 16,
+      "mcap_oku_exact": 15.57,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "6433",
+      "name": "ヒーハイスト",
+      "pct": 15.31,
+      "pct5": 10.66,
+      "turnover_m": 864.1,
+      "mcap_oku": 53,
+      "mcap_oku_exact": 53.08,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "6049",
+      "name": "イトクロ",
+      "pct": 14.6,
+      "pct5": 7.92,
+      "turnover_m": 107.4,
+      "mcap_oku": 53,
+      "mcap_oku_exact": 52.54,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "460A",
+      "name": "BRANU",
+      "pct": 13.22,
+      "pct5": 32.02,
+      "turnover_m": 364.8,
+      "mcap_oku": 65,
+      "mcap_oku_exact": 64.99,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "7600",
+      "name": "日本エム・ディ・エム",
+      "pct": 10.09,
+      "pct5": 11.06,
+      "turnover_m": 271.0,
+      "mcap_oku": 66,
+      "mcap_oku_exact": 66.15,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "5240",
+      "name": "monoAI technology",
+      "pct": 10.08,
+      "pct5": 16.96,
+      "turnover_m": 1285.1,
+      "mcap_oku": 16,
+      "mcap_oku_exact": 16.1,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "6522",
+      "name": "アスタリスク",
+      "pct": 9.99,
+      "pct5": 28.95,
+      "turnover_m": 1659.8,
+      "mcap_oku": 90,
+      "mcap_oku_exact": 90.13,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "8946",
+      "name": "ASIAN STAR",
+      "pct": 9.84,
+      "pct5": 13.56,
+      "turnover_m": 26.8,
+      "mcap_oku": 18,
+      "mcap_oku_exact": 17.91,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "9236",
+      "name": "ジャパンM&Aソリューション",
+      "pct": 9.3,
+      "pct5": 5.42,
+      "turnover_m": 14.9,
+      "mcap_oku": 42,
+      "mcap_oku_exact": 41.6,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "4124",
+      "name": "大阪油化工業",
+      "pct": 8.11,
+      "pct5": 12.97,
+      "turnover_m": 27.0,
+      "mcap_oku": 37,
+      "mcap_oku_exact": 37.25,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "3280",
+      "name": "エストラスト",
+      "pct": 8.05,
+      "pct5": 5.95,
+      "turnover_m": 46.2,
+      "mcap_oku": 63,
+      "mcap_oku_exact": 62.92,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "8783",
+      "name": "abc",
+      "pct": 7.89,
+      "pct5": 10.81,
+      "turnover_m": 42.2,
+      "mcap_oku": 22,
+      "mcap_oku_exact": 21.86,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "3907",
+      "name": "シリコンスタジオ",
+      "pct": 7.64,
+      "pct5": 6.43,
+      "turnover_m": 607.9,
+      "mcap_oku": 26,
+      "mcap_oku_exact": 25.91,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "6217",
+      "name": "津田駒工業",
+      "pct": 7.59,
+      "pct5": 4.34,
+      "turnover_m": 290.8,
+      "mcap_oku": 35,
+      "mcap_oku_exact": 35.32,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "4597",
+      "name": "ソレイジア・ファーマ",
+      "pct": 7.41,
+      "pct5": 20.83,
+      "turnover_m": 4290.6,
+      "mcap_oku": 79,
+      "mcap_oku_exact": 79.17,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "150A",
+      "name": "JSH",
+      "pct": 7.27,
+      "pct5": -3.78,
+      "turnover_m": 41.3,
+      "mcap_oku": 38,
+      "mcap_oku_exact": 38.39,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "2183",
+      "name": "リニカル",
+      "pct": 7.18,
+      "pct5": 10.0,
+      "turnover_m": 99.8,
+      "mcap_oku": 47,
+      "mcap_oku_exact": 47.21,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "4564",
+      "name": "オンコセラピー・サイエンス",
+      "pct": 7.14,
+      "pct5": 7.14,
+      "turnover_m": 5354.3,
+      "mcap_oku": 62,
+      "mcap_oku_exact": 61.99,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "7073",
+      "name": "ジェイック",
+      "pct": 6.45,
+      "pct5": 7.35,
+      "turnover_m": 31.3,
+      "mcap_oku": 22,
+      "mcap_oku_exact": 22.45,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "5817",
+      "name": "JMACS",
+      "pct": 5.62,
+      "pct5": 6.7,
+      "turnover_m": 283.1,
+      "mcap_oku": 53,
+      "mcap_oku_exact": 52.88,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "4884",
+      "name": "クリングルファーマ",
+      "pct": 5.55,
+      "pct5": 8.65,
+      "turnover_m": 499.2,
+      "mcap_oku": 64,
+      "mcap_oku_exact": 63.52,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "3195",
+      "name": "ジェネレーションパス",
+      "pct": 5.39,
+      "pct5": 0.94,
+      "turnover_m": 38.2,
+      "mcap_oku": 35,
+      "mcap_oku_exact": 35.11,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "4011",
+      "name": "ヘッドウォータース",
+      "pct": 5.05,
+      "pct5": 2.71,
+      "turnover_m": 65.4,
+      "mcap_oku": 97,
+      "mcap_oku_exact": 97.17,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    },
+    {
+      "code": "3441",
+      "name": "山王",
+      "pct": 5.01,
+      "pct5": 16.62,
+      "turnover_m": 334.4,
+      "mcap_oku": 75,
+      "mcap_oku_exact": 74.7,
+      "mcap_source": "jquants",
+      "mcap_status": "current",
+      "mcap_date": "2026-12-16",
+      "reason": "below_floor"
+    }
+  ]
+}
